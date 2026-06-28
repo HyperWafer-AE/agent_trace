@@ -1,0 +1,921 @@
+scope,policy,seed,session_id,parent_node_id,fanout_degree,shared_kv_bytes,decision,accepted,replica_regions,copy_traffic,avoided_remote_read_traffic,net_traffic_saving,prefix_hit_children,prefix_miss_children,reject_reason
+natural,WaferAgent-safe-state,0,nat_multi_000_terminal_bench_fix-git,llm_0000310,3,41156608.0,accept,True,"[""(4, 2)""]",41156608.0,82313216.0,41155926.79846548,2,1,
+natural,WaferAgent-safe-state,0,nat_multi_000_terminal_bench_fix-git,llm_0000318,2,39321600.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_001_terminal_bench_git-leak-recovery,llm_0000324,2,74186752.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_001_terminal_bench_git-leak-recovery,llm_0000329,2,62652416.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_002_terminal_bench_git-multibranch,llm_0000335,4,109576192.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,4,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_002_terminal_bench_git-multibranch,llm_0000343,2,98828288.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_002_terminal_bench_git-multibranch,llm_0000346,2,98828288.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_003_terminal_bench_polyglot-c-py,llm_0000352,3,73138176.0,accept,True,"[""(10, 1)""]",73138176.0,146276352.0,73136024.78053275,2,1,
+natural,WaferAgent-safe-state,0,nat_multi_003_terminal_bench_polyglot-c-py,llm_0000360,2,68419584.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_004_terminal_bench_custom-memory-heap-crash,llm_0000366,3,106168320.0,accept,True,"[""(2, 3)""]",106168320.0,212336640.0,106163786.99331822,2,1,
+natural,WaferAgent-safe-state,0,nat_multi_004_terminal_bench_custom-memory-heap-crash,llm_0000374,2,104333312.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_005_terminal_bench_log-summary-date-ranges,llm_0000380,3,132907008.0,accept,True,"[""(15, 2)""]",132907008.0,265814016.0,132899904.17537238,2,1,
+natural,WaferAgent-safe-state,0,nat_multi_005_terminal_bench_log-summary-date-ranges,llm_0000388,2,131072000.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_006_terminal_bench_gcode-to-text,llm_0000394,4,47448064.0,accept,True,"[""(1, 0)""]",47448064.0,142344192.0,94895222.6146508,3,1,
+natural,WaferAgent-safe-state,0,nat_multi_006_terminal_bench_gcode-to-text,llm_0000402,2,45613056.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_006_terminal_bench_gcode-to-text,llm_0000405,2,45613056.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_007_terminal_bench_financial-document-processor,llm_0000411,4,100925440.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,4,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_007_terminal_bench_financial-document-processor,llm_0000419,2,99090432.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_007_terminal_bench_financial-document-processor,llm_0000422,2,99090432.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_008_terminal_bench_multi-source-data-merger,llm_0000428,4,167247872.0,accept,True,"[""(9, 10)""]",167247872.0,334495744.0,167236622.90277836,2,2,
+natural,WaferAgent-safe-state,0,nat_multi_008_terminal_bench_multi-source-data-merger,llm_0000436,2,159645696.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_008_terminal_bench_multi-source-data-merger,llm_0000439,2,159645696.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_009_terminal_bench_nginx-request-logging,llm_0000445,2,160169984.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_009_terminal_bench_nginx-request-logging,llm_0000450,2,148635648.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_010_terminal_bench_modernize-scientific-stack,llm_0000456,3,114032640.0,accept,True,"[""(2, 1)""]",114032640.0,228065280.0,114027410.56430812,2,1,
+natural,WaferAgent-safe-state,0,nat_multi_010_terminal_bench_modernize-scientific-stack,llm_0000464,2,112197632.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_011_terminal_bench_merge-diff-arc-agi-task,llm_0000470,5,127664128.0,accept,True,"[""(14, 5)""]",127664128.0,382992384.0,255321701.58048037,3,2,
+natural,WaferAgent-safe-state,0,nat_multi_011_terminal_bench_merge-diff-arc-agi-task,llm_0000481,2,125829120.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_011_terminal_bench_merge-diff-arc-agi-task,llm_0000484,2,125829120.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_012_terminal_bench_largest-eigenval,llm_0000490,4,82575360.0,accept,True,"[""(14, 13)""]",82575360.0,247726080.0,165147977.81077275,3,1,
+natural,WaferAgent-safe-state,0,nat_multi_012_terminal_bench_largest-eigenval,llm_0000498,2,78118912.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_012_terminal_bench_largest-eigenval,llm_0000501,2,78118912.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_013_terminal_bench_hf-model-inference,llm_0000507,5,129236992.0,accept,True,"[""(3, 7)""]",129236992.0,387710976.0,258467267.080378,3,2,
+natural,WaferAgent-safe-state,0,nat_multi_013_terminal_bench_hf-model-inference,llm_0000518,2,118489088.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_013_terminal_bench_hf-model-inference,llm_0000521,2,118489088.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_014_terminal_bench_filter-js-from-html,llm_0000527,4,71565312.0,accept,True,"[""(5, 2)""]",71565312.0,143130624.0,71563252.31120265,2,2,
+natural,WaferAgent-safe-state,0,nat_multi_014_terminal_bench_filter-js-from-html,llm_0000535,2,64225280.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_014_terminal_bench_filter-js-from-html,llm_0000538,2,64225280.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_015_terminal_bench_db-wal-recovery,llm_0000544,3,91750400.0,accept,True,"[""(11, 14)""]",91750400.0,183500800.0,91747014.58120091,2,1,
+natural,WaferAgent-safe-state,0,nat_multi_015_terminal_bench_db-wal-recovery,llm_0000552,2,80216064.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_016_terminal_bench_build-cython-ext,llm_0000558,4,150470656.0,accept,True,"[""(14, 9)""]",150470656.0,451411968.0,300932206.577598,3,1,
+natural,WaferAgent-safe-state,0,nat_multi_016_terminal_bench_build-cython-ext,llm_0000566,2,137887744.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_016_terminal_bench_build-cython-ext,llm_0000569,2,137887744.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_017_terminal_bench_build-pmars,llm_0000575,3,69468160.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,3,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_017_terminal_bench_build-pmars,llm_0000583,2,67633152.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_018_terminal_bench_adaptive-rejection-sampler,llm_0000589,3,158597120.0,accept,True,"[""(8, 14)""]",158597120.0,317194240.0,158587004.5068087,2,1,
+natural,WaferAgent-safe-state,0,nat_multi_018_terminal_bench_adaptive-rejection-sampler,llm_0000597,2,156762112.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_019_terminal_bench_vulnerable-secret,llm_0000603,3,60293120.0,accept,True,"[""(6, 9)""]",60293120.0,120586240.0,60291658.05180024,2,1,
+natural,WaferAgent-safe-state,0,nat_multi_019_terminal_bench_vulnerable-secret,llm_0000611,2,53739520.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_020_terminal_bench_video-processing,llm_0000617,2,121110528.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_020_terminal_bench_video-processing,llm_0000622,2,112984064.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_021_terminal_bench_openssl-selfsigned-cert,llm_0000628,5,128974848.0,accept,True,"[""(14, 13)""]",128974848.0,386924544.0,257938723.26349664,3,2,
+natural,WaferAgent-safe-state,0,nat_multi_021_terminal_bench_openssl-selfsigned-cert,llm_0000639,2,116391936.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_021_terminal_bench_openssl-selfsigned-cert,llm_0000642,2,116391936.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_022_terminal_bench_path-tracing,llm_0000648,2,83623936.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_022_terminal_bench_path-tracing,llm_0000653,2,81788928.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_023_terminal_bench_headless-terminal,llm_0000659,2,81002496.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_023_terminal_bench_headless-terminal,llm_0000664,2,71565312.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_024_terminal_bench_dna-insert,llm_0000670,2,103022592.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_024_terminal_bench_dna-insert,llm_0000675,2,101187584.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_025_terminal_bench_query-optimize,llm_0000681,3,64487424.0,accept,True,"[""(4, 6)""]",64487424.0,128974848.0,64485751.57547718,2,1,
+natural,WaferAgent-safe-state,0,nat_multi_025_terminal_bench_query-optimize,llm_0000689,2,62652416.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_026_terminal_bench_bn-fit-modify,llm_0000695,2,118751232.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_026_terminal_bench_bn-fit-modify,llm_0000700,2,116916224.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_027_terminal_bench_break-filter-js-from-html,llm_0000706,2,66322432.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_027_terminal_bench_break-filter-js-from-html,llm_0000711,2,64225280.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_028_terminal_bench_build-pov-ray,llm_0000717,3,82051072.0,accept,True,"[""(2, 0)""]",82051072.0,164102144.0,82048364.52167897,2,1,
+natural,WaferAgent-safe-state,0,nat_multi_028_terminal_bench_build-pov-ray,llm_0000725,2,69468160.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_029_terminal_bench_caffe-cifar-10,llm_0000731,2,71827456.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_029_terminal_bench_caffe-cifar-10,llm_0000736,2,69992448.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_030_terminal_bench_cancel-async-tasks,llm_0000742,2,66846720.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_030_terminal_bench_cancel-async-tasks,llm_0000747,2,65011712.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_031_terminal_bench_chess-best-move,llm_0000753,3,51118080.0,accept,True,"[""(7, 10)""]",51118080.0,102236160.0,51117029.138368696,2,1,
+natural,WaferAgent-safe-state,0,nat_multi_031_terminal_bench_chess-best-move,llm_0000761,2,49283072.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_032_terminal_bench_circuit-fibsqrt,llm_0000767,5,112984064.0,accept,True,"[""(15, 0)""]",112984064.0,338952192.0,225962994.2956609,3,2,
+natural,WaferAgent-safe-state,0,nat_multi_032_terminal_bench_circuit-fibsqrt,llm_0000778,2,109314048.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_032_terminal_bench_circuit-fibsqrt,llm_0000781,2,109314048.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_033_terminal_bench_cobol-modernization,llm_0000787,4,128712704.0,accept,True,"[""(12, 12)""]",128712704.0,386138112.0,257418745.46816733,3,1,
+natural,WaferAgent-safe-state,0,nat_multi_033_terminal_bench_cobol-modernization,llm_0000795,2,117178368.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_033_terminal_bench_cobol-modernization,llm_0000798,2,117178368.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_034_terminal_bench_code-from-image,llm_0000804,5,51642368.0,accept,True,"[""(9, 8)""]",51642368.0,154927104.0,103283663.47168836,3,2,
+natural,WaferAgent-safe-state,0,nat_multi_034_terminal_bench_code-from-image,llm_0000815,2,49807360.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_034_terminal_bench_code-from-image,llm_0000818,2,49807360.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_035_terminal_bench_compile-compcert,llm_0000824,5,63963136.0,accept,True,"[""(8, 4)""]",63963136.0,191889408.0,127924626.65882756,3,2,
+natural,WaferAgent-safe-state,0,nat_multi_035_terminal_bench_compile-compcert,llm_0000835,2,51380224.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,0,nat_multi_035_terminal_bench_compile-compcert,llm_0000838,2,51380224.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_000_terminal_bench_fix-git,llm_0000310,3,41156608.0,accept,True,"[""(2, 4)""]",41156608.0,82313216.0,41155926.79846548,2,1,
+natural,WaferAgent-safe-state,1,nat_multi_000_terminal_bench_fix-git,llm_0000318,2,39321600.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_001_terminal_bench_git-leak-recovery,llm_0000324,2,74186752.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_001_terminal_bench_git-leak-recovery,llm_0000329,2,62652416.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_002_terminal_bench_git-multibranch,llm_0000335,4,109576192.0,accept,True,"[""(0, 0)""]",109576192.0,219152384.0,109571363.3149857,2,2,
+natural,WaferAgent-safe-state,1,nat_multi_002_terminal_bench_git-multibranch,llm_0000343,2,98828288.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_002_terminal_bench_git-multibranch,llm_0000346,2,98828288.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_003_terminal_bench_polyglot-c-py,llm_0000352,3,73138176.0,accept,True,"[""(13, 9)""]",73138176.0,146276352.0,73136024.78053275,2,1,
+natural,WaferAgent-safe-state,1,nat_multi_003_terminal_bench_polyglot-c-py,llm_0000360,2,68419584.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_004_terminal_bench_custom-memory-heap-crash,llm_0000366,3,106168320.0,accept,True,"[""(8, 12)""]",106168320.0,212336640.0,106163786.99331822,2,1,
+natural,WaferAgent-safe-state,1,nat_multi_004_terminal_bench_custom-memory-heap-crash,llm_0000374,2,104333312.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_005_terminal_bench_log-summary-date-ranges,llm_0000380,3,132907008.0,accept,True,"[""(13, 11)""]",132907008.0,265814016.0,132899904.17537238,2,1,
+natural,WaferAgent-safe-state,1,nat_multi_005_terminal_bench_log-summary-date-ranges,llm_0000388,2,131072000.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_006_terminal_bench_gcode-to-text,llm_0000394,4,47448064.0,accept,True,"[""(0, 6)""]",47448064.0,142344192.0,94895222.6146508,3,1,
+natural,WaferAgent-safe-state,1,nat_multi_006_terminal_bench_gcode-to-text,llm_0000402,2,45613056.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_006_terminal_bench_gcode-to-text,llm_0000405,2,45613056.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_007_terminal_bench_financial-document-processor,llm_0000411,4,100925440.0,accept,True,"[""(0, 8)""]",100925440.0,302776320.0,201846783.64325312,3,1,
+natural,WaferAgent-safe-state,1,nat_multi_007_terminal_bench_financial-document-processor,llm_0000419,2,99090432.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_007_terminal_bench_financial-document-processor,llm_0000422,2,99090432.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_008_terminal_bench_multi-source-data-merger,llm_0000428,4,167247872.0,accept,True,"[""(6, 13)""]",167247872.0,334495744.0,167236622.90277836,2,2,
+natural,WaferAgent-safe-state,1,nat_multi_008_terminal_bench_multi-source-data-merger,llm_0000436,2,159645696.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_008_terminal_bench_multi-source-data-merger,llm_0000439,2,159645696.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_009_terminal_bench_nginx-request-logging,llm_0000445,2,160169984.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_009_terminal_bench_nginx-request-logging,llm_0000450,2,148635648.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_010_terminal_bench_modernize-scientific-stack,llm_0000456,3,114032640.0,accept,True,"[""(11, 1)""]",114032640.0,228065280.0,114027410.56430812,2,1,
+natural,WaferAgent-safe-state,1,nat_multi_010_terminal_bench_modernize-scientific-stack,llm_0000464,2,112197632.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_011_terminal_bench_merge-diff-arc-agi-task,llm_0000470,5,127664128.0,accept,True,"[""(5, 8)""]",127664128.0,382992384.0,255321701.58048037,3,2,
+natural,WaferAgent-safe-state,1,nat_multi_011_terminal_bench_merge-diff-arc-agi-task,llm_0000481,2,125829120.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_011_terminal_bench_merge-diff-arc-agi-task,llm_0000484,2,125829120.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_012_terminal_bench_largest-eigenval,llm_0000490,4,82575360.0,accept,True,"[""(4, 3)""]",82575360.0,247726080.0,165147977.81077275,3,1,
+natural,WaferAgent-safe-state,1,nat_multi_012_terminal_bench_largest-eigenval,llm_0000498,2,78118912.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_012_terminal_bench_largest-eigenval,llm_0000501,2,78118912.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_013_terminal_bench_hf-model-inference,llm_0000507,5,129236992.0,accept,True,"[""(14, 9)""]",129236992.0,387710976.0,258467267.080378,3,2,
+natural,WaferAgent-safe-state,1,nat_multi_013_terminal_bench_hf-model-inference,llm_0000518,2,118489088.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_013_terminal_bench_hf-model-inference,llm_0000521,2,118489088.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_014_terminal_bench_filter-js-from-html,llm_0000527,4,71565312.0,accept,True,"[""(0, 14)""]",71565312.0,143130624.0,71563252.31120265,2,2,
+natural,WaferAgent-safe-state,1,nat_multi_014_terminal_bench_filter-js-from-html,llm_0000535,2,64225280.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_014_terminal_bench_filter-js-from-html,llm_0000538,2,64225280.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_015_terminal_bench_db-wal-recovery,llm_0000544,3,91750400.0,accept,True,"[""(1, 7)""]",91750400.0,183500800.0,91747014.58120091,2,1,
+natural,WaferAgent-safe-state,1,nat_multi_015_terminal_bench_db-wal-recovery,llm_0000552,2,80216064.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_016_terminal_bench_build-cython-ext,llm_0000558,4,150470656.0,accept,True,"[""(11, 12)""]",150470656.0,451411968.0,300932206.577598,3,1,
+natural,WaferAgent-safe-state,1,nat_multi_016_terminal_bench_build-cython-ext,llm_0000566,2,137887744.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_016_terminal_bench_build-cython-ext,llm_0000569,2,137887744.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_017_terminal_bench_build-pmars,llm_0000575,3,69468160.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,3,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_017_terminal_bench_build-pmars,llm_0000583,2,67633152.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_018_terminal_bench_adaptive-rejection-sampler,llm_0000589,3,158597120.0,accept,True,"[""(8, 11)""]",158597120.0,317194240.0,158587004.5068087,2,1,
+natural,WaferAgent-safe-state,1,nat_multi_018_terminal_bench_adaptive-rejection-sampler,llm_0000597,2,156762112.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_019_terminal_bench_vulnerable-secret,llm_0000603,3,60293120.0,accept,True,"[""(12, 9)""]",60293120.0,120586240.0,60291658.05180024,2,1,
+natural,WaferAgent-safe-state,1,nat_multi_019_terminal_bench_vulnerable-secret,llm_0000611,2,53739520.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_020_terminal_bench_video-processing,llm_0000617,2,121110528.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_020_terminal_bench_video-processing,llm_0000622,2,112984064.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_021_terminal_bench_openssl-selfsigned-cert,llm_0000628,5,128974848.0,accept,True,"[""(10, 10)""]",128974848.0,386924544.0,257943006.30190876,3,2,
+natural,WaferAgent-safe-state,1,nat_multi_021_terminal_bench_openssl-selfsigned-cert,llm_0000639,2,116391936.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_021_terminal_bench_openssl-selfsigned-cert,llm_0000642,2,116391936.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_022_terminal_bench_path-tracing,llm_0000648,2,83623936.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_022_terminal_bench_path-tracing,llm_0000653,2,81788928.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_023_terminal_bench_headless-terminal,llm_0000659,2,81002496.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_023_terminal_bench_headless-terminal,llm_0000664,2,71565312.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_024_terminal_bench_dna-insert,llm_0000670,2,103022592.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_024_terminal_bench_dna-insert,llm_0000675,2,101187584.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_025_terminal_bench_query-optimize,llm_0000681,3,64487424.0,accept,True,"[""(13, 11)""]",64487424.0,128974848.0,64482304.7493265,2,1,
+natural,WaferAgent-safe-state,1,nat_multi_025_terminal_bench_query-optimize,llm_0000689,2,62652416.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_026_terminal_bench_bn-fit-modify,llm_0000695,2,118751232.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_026_terminal_bench_bn-fit-modify,llm_0000700,2,116916224.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_027_terminal_bench_break-filter-js-from-html,llm_0000706,2,66322432.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_027_terminal_bench_break-filter-js-from-html,llm_0000711,2,64225280.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_028_terminal_bench_build-pov-ray,llm_0000717,3,82051072.0,accept,True,"[""(12, 4)""]",82051072.0,164102144.0,82048364.52167897,2,1,
+natural,WaferAgent-safe-state,1,nat_multi_028_terminal_bench_build-pov-ray,llm_0000725,2,69468160.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_029_terminal_bench_caffe-cifar-10,llm_0000731,2,71827456.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_029_terminal_bench_caffe-cifar-10,llm_0000736,2,69992448.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_030_terminal_bench_cancel-async-tasks,llm_0000742,2,66846720.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_030_terminal_bench_cancel-async-tasks,llm_0000747,2,65011712.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_031_terminal_bench_chess-best-move,llm_0000753,3,51118080.0,accept,True,"[""(13, 3)""]",51118080.0,102236160.0,51117029.138368696,2,1,
+natural,WaferAgent-safe-state,1,nat_multi_031_terminal_bench_chess-best-move,llm_0000761,2,49283072.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_032_terminal_bench_circuit-fibsqrt,llm_0000767,5,112984064.0,accept,True,"[""(10, 4)""]",112984064.0,338952192.0,225962994.2956609,3,2,
+natural,WaferAgent-safe-state,1,nat_multi_032_terminal_bench_circuit-fibsqrt,llm_0000778,2,109314048.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_032_terminal_bench_circuit-fibsqrt,llm_0000781,2,109314048.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_033_terminal_bench_cobol-modernization,llm_0000787,4,128712704.0,accept,True,"[""(0, 8)""]",128712704.0,386138112.0,257413521.2833291,3,1,
+natural,WaferAgent-safe-state,1,nat_multi_033_terminal_bench_cobol-modernization,llm_0000795,2,117178368.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_033_terminal_bench_cobol-modernization,llm_0000798,2,117178368.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_034_terminal_bench_code-from-image,llm_0000804,5,51642368.0,accept,True,"[""(7, 7)""]",51642368.0,154927104.0,103283663.47168836,3,2,
+natural,WaferAgent-safe-state,1,nat_multi_034_terminal_bench_code-from-image,llm_0000815,2,49807360.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_034_terminal_bench_code-from-image,llm_0000818,2,49807360.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_035_terminal_bench_compile-compcert,llm_0000824,5,63963136.0,accept,True,"[""(1, 2)""]",63963136.0,191889408.0,127924626.65882756,3,2,
+natural,WaferAgent-safe-state,1,nat_multi_035_terminal_bench_compile-compcert,llm_0000835,2,51380224.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,1,nat_multi_035_terminal_bench_compile-compcert,llm_0000838,2,51380224.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_000_terminal_bench_fix-git,llm_0000310,3,41156608.0,accept,True,"[""(0, 14)""]",41156608.0,82313216.0,41155926.79846548,2,1,
+natural,WaferAgent-safe-state,2,nat_multi_000_terminal_bench_fix-git,llm_0000318,2,39321600.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_001_terminal_bench_git-leak-recovery,llm_0000324,2,74186752.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_001_terminal_bench_git-leak-recovery,llm_0000329,2,62652416.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_002_terminal_bench_git-multibranch,llm_0000335,4,109576192.0,accept,True,"[""(2, 7)""]",109576192.0,219152384.0,109571363.3149857,2,2,
+natural,WaferAgent-safe-state,2,nat_multi_002_terminal_bench_git-multibranch,llm_0000343,2,98828288.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_002_terminal_bench_git-multibranch,llm_0000346,2,98828288.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_003_terminal_bench_polyglot-c-py,llm_0000352,3,73138176.0,accept,True,"[""(10, 10)""]",73138176.0,146276352.0,73136024.78053275,2,1,
+natural,WaferAgent-safe-state,2,nat_multi_003_terminal_bench_polyglot-c-py,llm_0000360,2,68419584.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_004_terminal_bench_custom-memory-heap-crash,llm_0000366,3,106168320.0,accept,True,"[""(6, 10)""]",106168320.0,212336640.0,106163786.99331822,2,1,
+natural,WaferAgent-safe-state,2,nat_multi_004_terminal_bench_custom-memory-heap-crash,llm_0000374,2,104333312.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_005_terminal_bench_log-summary-date-ranges,llm_0000380,3,132907008.0,accept,True,"[""(5, 7)""]",132907008.0,265814016.0,132899904.17537238,2,1,
+natural,WaferAgent-safe-state,2,nat_multi_005_terminal_bench_log-summary-date-ranges,llm_0000388,2,131072000.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_006_terminal_bench_gcode-to-text,llm_0000394,4,47448064.0,accept,True,"[""(12, 8)""]",47448064.0,142344192.0,94895222.6146508,3,1,
+natural,WaferAgent-safe-state,2,nat_multi_006_terminal_bench_gcode-to-text,llm_0000402,2,45613056.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_006_terminal_bench_gcode-to-text,llm_0000405,2,45613056.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_007_terminal_bench_financial-document-processor,llm_0000411,4,100925440.0,accept,True,"[""(11, 0)""]",100925440.0,302776320.0,201846783.64325312,3,1,
+natural,WaferAgent-safe-state,2,nat_multi_007_terminal_bench_financial-document-processor,llm_0000419,2,99090432.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_007_terminal_bench_financial-document-processor,llm_0000422,2,99090432.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_008_terminal_bench_multi-source-data-merger,llm_0000428,4,167247872.0,accept,True,"[""(13, 11)""]",167247872.0,334495744.0,167236622.90277836,2,2,
+natural,WaferAgent-safe-state,2,nat_multi_008_terminal_bench_multi-source-data-merger,llm_0000436,2,159645696.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_008_terminal_bench_multi-source-data-merger,llm_0000439,2,159645696.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_009_terminal_bench_nginx-request-logging,llm_0000445,2,160169984.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_009_terminal_bench_nginx-request-logging,llm_0000450,2,148635648.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_010_terminal_bench_modernize-scientific-stack,llm_0000456,3,114032640.0,accept,True,"[""(11, 14)""]",114032640.0,228065280.0,114027410.56430812,2,1,
+natural,WaferAgent-safe-state,2,nat_multi_010_terminal_bench_modernize-scientific-stack,llm_0000464,2,112197632.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_011_terminal_bench_merge-diff-arc-agi-task,llm_0000470,5,127664128.0,accept,True,"[""(6, 8)""]",127664128.0,382992384.0,255321701.58048037,3,2,
+natural,WaferAgent-safe-state,2,nat_multi_011_terminal_bench_merge-diff-arc-agi-task,llm_0000481,2,125829120.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_011_terminal_bench_merge-diff-arc-agi-task,llm_0000484,2,125829120.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_012_terminal_bench_largest-eigenval,llm_0000490,4,82575360.0,accept,True,"[""(0, 7)""]",82575360.0,247726080.0,165147977.81077275,3,1,
+natural,WaferAgent-safe-state,2,nat_multi_012_terminal_bench_largest-eigenval,llm_0000498,2,78118912.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_012_terminal_bench_largest-eigenval,llm_0000501,2,78118912.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_013_terminal_bench_hf-model-inference,llm_0000507,5,129236992.0,accept,True,"[""(9, 2)""]",129236992.0,387710976.0,258467267.080378,3,2,
+natural,WaferAgent-safe-state,2,nat_multi_013_terminal_bench_hf-model-inference,llm_0000518,2,118489088.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_013_terminal_bench_hf-model-inference,llm_0000521,2,118489088.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_014_terminal_bench_filter-js-from-html,llm_0000527,4,71565312.0,accept,True,"[""(11, 14)""]",71565312.0,143130624.0,71559970.38949256,2,2,
+natural,WaferAgent-safe-state,2,nat_multi_014_terminal_bench_filter-js-from-html,llm_0000535,2,64225280.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_014_terminal_bench_filter-js-from-html,llm_0000538,2,64225280.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_015_terminal_bench_db-wal-recovery,llm_0000544,3,91750400.0,accept,True,"[""(4, 4)""]",91750400.0,183500800.0,91747014.58120091,2,1,
+natural,WaferAgent-safe-state,2,nat_multi_015_terminal_bench_db-wal-recovery,llm_0000552,2,80216064.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_016_terminal_bench_build-cython-ext,llm_0000558,4,150470656.0,accept,True,"[""(8, 6)""]",150470656.0,451411968.0,300932206.577598,3,1,
+natural,WaferAgent-safe-state,2,nat_multi_016_terminal_bench_build-cython-ext,llm_0000566,2,137887744.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_016_terminal_bench_build-cython-ext,llm_0000569,2,137887744.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_017_terminal_bench_build-pmars,llm_0000575,3,69468160.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,3,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_017_terminal_bench_build-pmars,llm_0000583,2,67633152.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_018_terminal_bench_adaptive-rejection-sampler,llm_0000589,3,158597120.0,accept,True,"[""(3, 1)""]",158597120.0,317194240.0,158587004.5068087,2,1,
+natural,WaferAgent-safe-state,2,nat_multi_018_terminal_bench_adaptive-rejection-sampler,llm_0000597,2,156762112.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_019_terminal_bench_vulnerable-secret,llm_0000603,3,60293120.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,3,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_019_terminal_bench_vulnerable-secret,llm_0000611,2,53739520.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_020_terminal_bench_video-processing,llm_0000617,2,121110528.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_020_terminal_bench_video-processing,llm_0000622,2,112984064.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_021_terminal_bench_openssl-selfsigned-cert,llm_0000628,5,128974848.0,accept,True,"[""(8, 6)""]",128974848.0,386924544.0,257935201.6541356,3,2,
+natural,WaferAgent-safe-state,2,nat_multi_021_terminal_bench_openssl-selfsigned-cert,llm_0000639,2,116391936.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_021_terminal_bench_openssl-selfsigned-cert,llm_0000642,2,116391936.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_022_terminal_bench_path-tracing,llm_0000648,2,83623936.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_022_terminal_bench_path-tracing,llm_0000653,2,81788928.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_023_terminal_bench_headless-terminal,llm_0000659,2,81002496.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_023_terminal_bench_headless-terminal,llm_0000664,2,71565312.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_024_terminal_bench_dna-insert,llm_0000670,2,103022592.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_024_terminal_bench_dna-insert,llm_0000675,2,101187584.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_025_terminal_bench_query-optimize,llm_0000681,3,64487424.0,accept,True,"[""(13, 7)""]",64487424.0,128974848.0,64485751.57547718,2,1,
+natural,WaferAgent-safe-state,2,nat_multi_025_terminal_bench_query-optimize,llm_0000689,2,62652416.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_026_terminal_bench_bn-fit-modify,llm_0000695,2,118751232.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_026_terminal_bench_bn-fit-modify,llm_0000700,2,116916224.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_027_terminal_bench_break-filter-js-from-html,llm_0000706,2,66322432.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_027_terminal_bench_break-filter-js-from-html,llm_0000711,2,64225280.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_028_terminal_bench_build-pov-ray,llm_0000717,3,82051072.0,accept,True,"[""(11, 6)""]",82051072.0,164102144.0,82048364.52167897,2,1,
+natural,WaferAgent-safe-state,2,nat_multi_028_terminal_bench_build-pov-ray,llm_0000725,2,69468160.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_029_terminal_bench_caffe-cifar-10,llm_0000731,2,71827456.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_029_terminal_bench_caffe-cifar-10,llm_0000736,2,69992448.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_030_terminal_bench_cancel-async-tasks,llm_0000742,2,66846720.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_030_terminal_bench_cancel-async-tasks,llm_0000747,2,65011712.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_031_terminal_bench_chess-best-move,llm_0000753,3,51118080.0,accept,True,"[""(2, 8)""]",51118080.0,102236160.0,51117029.138368696,2,1,
+natural,WaferAgent-safe-state,2,nat_multi_031_terminal_bench_chess-best-move,llm_0000761,2,49283072.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_032_terminal_bench_circuit-fibsqrt,llm_0000767,5,112984064.0,accept,True,"[""(3, 5)""]",112984064.0,338952192.0,225962994.2956609,3,2,
+natural,WaferAgent-safe-state,2,nat_multi_032_terminal_bench_circuit-fibsqrt,llm_0000778,2,109314048.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_032_terminal_bench_circuit-fibsqrt,llm_0000781,2,109314048.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_033_terminal_bench_cobol-modernization,llm_0000787,4,128712704.0,accept,True,"[""(9, 8)""]",128712704.0,386138112.0,257418745.46816733,3,1,
+natural,WaferAgent-safe-state,2,nat_multi_033_terminal_bench_cobol-modernization,llm_0000795,2,117178368.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_033_terminal_bench_cobol-modernization,llm_0000798,2,117178368.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_034_terminal_bench_code-from-image,llm_0000804,5,51642368.0,accept,True,"[""(15, 10)""]",51642368.0,154927104.0,103283663.47168836,3,2,
+natural,WaferAgent-safe-state,2,nat_multi_034_terminal_bench_code-from-image,llm_0000815,2,49807360.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_034_terminal_bench_code-from-image,llm_0000818,2,49807360.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_035_terminal_bench_compile-compcert,llm_0000824,5,63963136.0,accept,True,"[""(3, 11)""]",63963136.0,191889408.0,127924626.65882756,3,2,
+natural,WaferAgent-safe-state,2,nat_multi_035_terminal_bench_compile-compcert,llm_0000835,2,51380224.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,2,nat_multi_035_terminal_bench_compile-compcert,llm_0000838,2,51380224.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_000_terminal_bench_fix-git,llm_0000310,3,41156608.0,accept,True,"[""(7, 12)""]",41156608.0,82313216.0,41155926.79846548,2,1,
+natural,WaferAgent-safe-state,3,nat_multi_000_terminal_bench_fix-git,llm_0000318,2,39321600.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_001_terminal_bench_git-leak-recovery,llm_0000324,2,74186752.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_001_terminal_bench_git-leak-recovery,llm_0000329,2,62652416.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_002_terminal_bench_git-multibranch,llm_0000335,4,109576192.0,accept,True,"[""(13, 14)""]",109576192.0,219152384.0,109571363.3149857,2,2,
+natural,WaferAgent-safe-state,3,nat_multi_002_terminal_bench_git-multibranch,llm_0000343,2,98828288.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_002_terminal_bench_git-multibranch,llm_0000346,2,98828288.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_003_terminal_bench_polyglot-c-py,llm_0000352,3,73138176.0,accept,True,"[""(10, 4)""]",73138176.0,146276352.0,73136024.78053275,2,1,
+natural,WaferAgent-safe-state,3,nat_multi_003_terminal_bench_polyglot-c-py,llm_0000360,2,68419584.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_004_terminal_bench_custom-memory-heap-crash,llm_0000366,3,106168320.0,accept,True,"[""(2, 5)""]",106168320.0,212336640.0,106163786.99331822,2,1,
+natural,WaferAgent-safe-state,3,nat_multi_004_terminal_bench_custom-memory-heap-crash,llm_0000374,2,104333312.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_005_terminal_bench_log-summary-date-ranges,llm_0000380,3,132907008.0,accept,True,"[""(10, 2)""]",132907008.0,265814016.0,132899904.17537238,2,1,
+natural,WaferAgent-safe-state,3,nat_multi_005_terminal_bench_log-summary-date-ranges,llm_0000388,2,131072000.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_006_terminal_bench_gcode-to-text,llm_0000394,4,47448064.0,accept,True,"[""(9, 4)""]",47448064.0,142344192.0,94895222.6146508,3,1,
+natural,WaferAgent-safe-state,3,nat_multi_006_terminal_bench_gcode-to-text,llm_0000402,2,45613056.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_006_terminal_bench_gcode-to-text,llm_0000405,2,45613056.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_007_terminal_bench_financial-document-processor,llm_0000411,4,100925440.0,accept,True,"[""(3, 3)""]",100925440.0,302776320.0,201846783.64325312,3,1,
+natural,WaferAgent-safe-state,3,nat_multi_007_terminal_bench_financial-document-processor,llm_0000419,2,99090432.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_007_terminal_bench_financial-document-processor,llm_0000422,2,99090432.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_008_terminal_bench_multi-source-data-merger,llm_0000428,4,167247872.0,accept,True,"[""(10, 8)""]",167247872.0,334495744.0,167236622.90277836,2,2,
+natural,WaferAgent-safe-state,3,nat_multi_008_terminal_bench_multi-source-data-merger,llm_0000436,2,159645696.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_008_terminal_bench_multi-source-data-merger,llm_0000439,2,159645696.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_009_terminal_bench_nginx-request-logging,llm_0000445,2,160169984.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_009_terminal_bench_nginx-request-logging,llm_0000450,2,148635648.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_010_terminal_bench_modernize-scientific-stack,llm_0000456,3,114032640.0,accept,True,"[""(6, 1)""]",114032640.0,228065280.0,114027410.56430812,2,1,
+natural,WaferAgent-safe-state,3,nat_multi_010_terminal_bench_modernize-scientific-stack,llm_0000464,2,112197632.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_011_terminal_bench_merge-diff-arc-agi-task,llm_0000470,5,127664128.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,5,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_011_terminal_bench_merge-diff-arc-agi-task,llm_0000481,2,125829120.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_011_terminal_bench_merge-diff-arc-agi-task,llm_0000484,2,125829120.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_012_terminal_bench_largest-eigenval,llm_0000490,4,82575360.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,4,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_012_terminal_bench_largest-eigenval,llm_0000498,2,78118912.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_012_terminal_bench_largest-eigenval,llm_0000501,2,78118912.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_013_terminal_bench_hf-model-inference,llm_0000507,5,129236992.0,accept,True,"[""(3, 11)""]",129236992.0,387710976.0,258467267.080378,3,2,
+natural,WaferAgent-safe-state,3,nat_multi_013_terminal_bench_hf-model-inference,llm_0000518,2,118489088.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_013_terminal_bench_hf-model-inference,llm_0000521,2,118489088.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_014_terminal_bench_filter-js-from-html,llm_0000527,4,71565312.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,4,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_014_terminal_bench_filter-js-from-html,llm_0000535,2,64225280.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_014_terminal_bench_filter-js-from-html,llm_0000538,2,64225280.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_015_terminal_bench_db-wal-recovery,llm_0000544,3,91750400.0,accept,True,"[""(12, 4)""]",91750400.0,183500800.0,91747014.58120091,2,1,
+natural,WaferAgent-safe-state,3,nat_multi_015_terminal_bench_db-wal-recovery,llm_0000552,2,80216064.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_016_terminal_bench_build-cython-ext,llm_0000558,4,150470656.0,accept,True,"[""(14, 1)""]",150470656.0,451411968.0,300932206.577598,3,1,
+natural,WaferAgent-safe-state,3,nat_multi_016_terminal_bench_build-cython-ext,llm_0000566,2,137887744.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_016_terminal_bench_build-cython-ext,llm_0000569,2,137887744.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_017_terminal_bench_build-pmars,llm_0000575,3,69468160.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,3,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_017_terminal_bench_build-pmars,llm_0000583,2,67633152.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_018_terminal_bench_adaptive-rejection-sampler,llm_0000589,3,158597120.0,accept,True,"[""(2, 2)""]",158597120.0,317194240.0,158587004.5068087,2,1,
+natural,WaferAgent-safe-state,3,nat_multi_018_terminal_bench_adaptive-rejection-sampler,llm_0000597,2,156762112.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_019_terminal_bench_vulnerable-secret,llm_0000603,3,60293120.0,accept,True,"[""(10, 10)""]",60293120.0,120586240.0,60291658.05180024,2,1,
+natural,WaferAgent-safe-state,3,nat_multi_019_terminal_bench_vulnerable-secret,llm_0000611,2,53739520.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_020_terminal_bench_video-processing,llm_0000617,2,121110528.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_020_terminal_bench_video-processing,llm_0000622,2,112984064.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_021_terminal_bench_openssl-selfsigned-cert,llm_0000628,5,128974848.0,accept,True,"[""(0, 3)""]",128974848.0,386924544.0,257943006.30190876,3,2,
+natural,WaferAgent-safe-state,3,nat_multi_021_terminal_bench_openssl-selfsigned-cert,llm_0000639,2,116391936.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_021_terminal_bench_openssl-selfsigned-cert,llm_0000642,2,116391936.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_022_terminal_bench_path-tracing,llm_0000648,2,83623936.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_022_terminal_bench_path-tracing,llm_0000653,2,81788928.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_023_terminal_bench_headless-terminal,llm_0000659,2,81002496.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_023_terminal_bench_headless-terminal,llm_0000664,2,71565312.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_024_terminal_bench_dna-insert,llm_0000670,2,103022592.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_024_terminal_bench_dna-insert,llm_0000675,2,101187584.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_025_terminal_bench_query-optimize,llm_0000681,3,64487424.0,accept,True,"[""(13, 0)""]",64487424.0,128974848.0,64485751.57547718,2,1,
+natural,WaferAgent-safe-state,3,nat_multi_025_terminal_bench_query-optimize,llm_0000689,2,62652416.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_026_terminal_bench_bn-fit-modify,llm_0000695,2,118751232.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_026_terminal_bench_bn-fit-modify,llm_0000700,2,116916224.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_027_terminal_bench_break-filter-js-from-html,llm_0000706,2,66322432.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_027_terminal_bench_break-filter-js-from-html,llm_0000711,2,64225280.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_028_terminal_bench_build-pov-ray,llm_0000717,3,82051072.0,accept,True,"[""(11, 0)""]",82051072.0,164102144.0,82048364.52167897,2,1,
+natural,WaferAgent-safe-state,3,nat_multi_028_terminal_bench_build-pov-ray,llm_0000725,2,69468160.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_029_terminal_bench_caffe-cifar-10,llm_0000731,2,71827456.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_029_terminal_bench_caffe-cifar-10,llm_0000736,2,69992448.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_030_terminal_bench_cancel-async-tasks,llm_0000742,2,66846720.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_030_terminal_bench_cancel-async-tasks,llm_0000747,2,65011712.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_031_terminal_bench_chess-best-move,llm_0000753,3,51118080.0,accept,True,"[""(12, 0)""]",51118080.0,102236160.0,51117029.138368696,2,1,
+natural,WaferAgent-safe-state,3,nat_multi_031_terminal_bench_chess-best-move,llm_0000761,2,49283072.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_032_terminal_bench_circuit-fibsqrt,llm_0000767,5,112984064.0,accept,True,"[""(3, 3)""]",112984064.0,338952192.0,225958408.504082,3,2,
+natural,WaferAgent-safe-state,3,nat_multi_032_terminal_bench_circuit-fibsqrt,llm_0000778,2,109314048.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_032_terminal_bench_circuit-fibsqrt,llm_0000781,2,109314048.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_033_terminal_bench_cobol-modernization,llm_0000787,4,128712704.0,accept,True,"[""(12, 5)""]",128712704.0,386138112.0,257418745.46816733,3,1,
+natural,WaferAgent-safe-state,3,nat_multi_033_terminal_bench_cobol-modernization,llm_0000795,2,117178368.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_033_terminal_bench_cobol-modernization,llm_0000798,2,117178368.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_034_terminal_bench_code-from-image,llm_0000804,5,51642368.0,accept,True,"[""(10, 3)""]",51642368.0,154927104.0,103283663.47168836,3,2,
+natural,WaferAgent-safe-state,3,nat_multi_034_terminal_bench_code-from-image,llm_0000815,2,49807360.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_034_terminal_bench_code-from-image,llm_0000818,2,49807360.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_035_terminal_bench_compile-compcert,llm_0000824,5,63963136.0,accept,True,"[""(2, 12)""]",63963136.0,191889408.0,127924626.65882756,3,2,
+natural,WaferAgent-safe-state,3,nat_multi_035_terminal_bench_compile-compcert,llm_0000835,2,51380224.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,3,nat_multi_035_terminal_bench_compile-compcert,llm_0000838,2,51380224.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_000_terminal_bench_fix-git,llm_0000310,3,41156608.0,accept,True,"[""(2, 13)""]",41156608.0,82313216.0,41155926.79846548,2,1,
+natural,WaferAgent-safe-state,4,nat_multi_000_terminal_bench_fix-git,llm_0000318,2,39321600.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_001_terminal_bench_git-leak-recovery,llm_0000324,2,74186752.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_001_terminal_bench_git-leak-recovery,llm_0000329,2,62652416.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_002_terminal_bench_git-multibranch,llm_0000335,4,109576192.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,4,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_002_terminal_bench_git-multibranch,llm_0000343,2,98828288.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_002_terminal_bench_git-multibranch,llm_0000346,2,98828288.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_003_terminal_bench_polyglot-c-py,llm_0000352,3,73138176.0,accept,True,"[""(9, 3)""]",73138176.0,146276352.0,73136024.78053275,2,1,
+natural,WaferAgent-safe-state,4,nat_multi_003_terminal_bench_polyglot-c-py,llm_0000360,2,68419584.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_004_terminal_bench_custom-memory-heap-crash,llm_0000366,3,106168320.0,accept,True,"[""(13, 0)""]",106168320.0,212336640.0,106163786.99331822,2,1,
+natural,WaferAgent-safe-state,4,nat_multi_004_terminal_bench_custom-memory-heap-crash,llm_0000374,2,104333312.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_005_terminal_bench_log-summary-date-ranges,llm_0000380,3,132907008.0,accept,True,"[""(1, 5)""]",132907008.0,265814016.0,132899904.17537238,2,1,
+natural,WaferAgent-safe-state,4,nat_multi_005_terminal_bench_log-summary-date-ranges,llm_0000388,2,131072000.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_006_terminal_bench_gcode-to-text,llm_0000394,4,47448064.0,accept,True,"[""(9, 11)""]",47448064.0,142344192.0,94895222.6146508,3,1,
+natural,WaferAgent-safe-state,4,nat_multi_006_terminal_bench_gcode-to-text,llm_0000402,2,45613056.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_006_terminal_bench_gcode-to-text,llm_0000405,2,45613056.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_007_terminal_bench_financial-document-processor,llm_0000411,4,100925440.0,accept,True,"[""(8, 7)""]",100925440.0,302776320.0,201846783.64325312,3,1,
+natural,WaferAgent-safe-state,4,nat_multi_007_terminal_bench_financial-document-processor,llm_0000419,2,99090432.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_007_terminal_bench_financial-document-processor,llm_0000422,2,99090432.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_008_terminal_bench_multi-source-data-merger,llm_0000428,4,167247872.0,accept,True,"[""(3, 2)""]",167247872.0,334495744.0,167236622.90277836,2,2,
+natural,WaferAgent-safe-state,4,nat_multi_008_terminal_bench_multi-source-data-merger,llm_0000436,2,159645696.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_008_terminal_bench_multi-source-data-merger,llm_0000439,2,159645696.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_009_terminal_bench_nginx-request-logging,llm_0000445,2,160169984.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_009_terminal_bench_nginx-request-logging,llm_0000450,2,148635648.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_010_terminal_bench_modernize-scientific-stack,llm_0000456,3,114032640.0,accept,True,"[""(9, 6)""]",114032640.0,228065280.0,114027410.56430812,2,1,
+natural,WaferAgent-safe-state,4,nat_multi_010_terminal_bench_modernize-scientific-stack,llm_0000464,2,112197632.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_011_terminal_bench_merge-diff-arc-agi-task,llm_0000470,5,127664128.0,accept,True,"[""(1, 8)""]",127664128.0,382992384.0,255321701.58048037,3,2,
+natural,WaferAgent-safe-state,4,nat_multi_011_terminal_bench_merge-diff-arc-agi-task,llm_0000481,2,125829120.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_011_terminal_bench_merge-diff-arc-agi-task,llm_0000484,2,125829120.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_012_terminal_bench_largest-eigenval,llm_0000490,4,82575360.0,accept,True,"[""(0, 11)""]",82575360.0,247726080.0,165147977.81077275,3,1,
+natural,WaferAgent-safe-state,4,nat_multi_012_terminal_bench_largest-eigenval,llm_0000498,2,78118912.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_012_terminal_bench_largest-eigenval,llm_0000501,2,78118912.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_013_terminal_bench_hf-model-inference,llm_0000507,5,129236992.0,accept,True,"[""(3, 1)""]",129236992.0,387710976.0,258467267.080378,3,2,
+natural,WaferAgent-safe-state,4,nat_multi_013_terminal_bench_hf-model-inference,llm_0000518,2,118489088.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_013_terminal_bench_hf-model-inference,llm_0000521,2,118489088.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_014_terminal_bench_filter-js-from-html,llm_0000527,4,71565312.0,accept,True,"[""(2, 5)""]",71565312.0,143130624.0,71563252.31120265,2,2,
+natural,WaferAgent-safe-state,4,nat_multi_014_terminal_bench_filter-js-from-html,llm_0000535,2,64225280.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_014_terminal_bench_filter-js-from-html,llm_0000538,2,64225280.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_015_terminal_bench_db-wal-recovery,llm_0000544,3,91750400.0,accept,True,"[""(2, 3)""]",91750400.0,183500800.0,91747014.58120091,2,1,
+natural,WaferAgent-safe-state,4,nat_multi_015_terminal_bench_db-wal-recovery,llm_0000552,2,80216064.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_016_terminal_bench_build-cython-ext,llm_0000558,4,150470656.0,accept,True,"[""(14, 6)""]",150470656.0,451411968.0,300932206.577598,3,1,
+natural,WaferAgent-safe-state,4,nat_multi_016_terminal_bench_build-cython-ext,llm_0000566,2,137887744.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_016_terminal_bench_build-cython-ext,llm_0000569,2,137887744.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_017_terminal_bench_build-pmars,llm_0000575,3,69468160.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,3,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_017_terminal_bench_build-pmars,llm_0000583,2,67633152.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_018_terminal_bench_adaptive-rejection-sampler,llm_0000589,3,158597120.0,accept,True,"[""(9, 1)""]",158597120.0,317194240.0,158587004.5068087,2,1,
+natural,WaferAgent-safe-state,4,nat_multi_018_terminal_bench_adaptive-rejection-sampler,llm_0000597,2,156762112.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_019_terminal_bench_vulnerable-secret,llm_0000603,3,60293120.0,accept,True,"[""(11, 2)""]",60293120.0,120586240.0,60291658.05180024,2,1,
+natural,WaferAgent-safe-state,4,nat_multi_019_terminal_bench_vulnerable-secret,llm_0000611,2,53739520.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_020_terminal_bench_video-processing,llm_0000617,2,121110528.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_020_terminal_bench_video-processing,llm_0000622,2,112984064.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_021_terminal_bench_openssl-selfsigned-cert,llm_0000628,5,128974848.0,accept,True,"[""(5, 12)""]",128974848.0,386924544.0,257943006.30190876,3,2,
+natural,WaferAgent-safe-state,4,nat_multi_021_terminal_bench_openssl-selfsigned-cert,llm_0000639,2,116391936.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_021_terminal_bench_openssl-selfsigned-cert,llm_0000642,2,116391936.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_022_terminal_bench_path-tracing,llm_0000648,2,83623936.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_022_terminal_bench_path-tracing,llm_0000653,2,81788928.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_023_terminal_bench_headless-terminal,llm_0000659,2,81002496.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_023_terminal_bench_headless-terminal,llm_0000664,2,71565312.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_024_terminal_bench_dna-insert,llm_0000670,2,103022592.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_024_terminal_bench_dna-insert,llm_0000675,2,101187584.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_025_terminal_bench_query-optimize,llm_0000681,3,64487424.0,accept,True,"[""(3, 7)""]",64487424.0,128974848.0,64485751.57547718,2,1,
+natural,WaferAgent-safe-state,4,nat_multi_025_terminal_bench_query-optimize,llm_0000689,2,62652416.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_026_terminal_bench_bn-fit-modify,llm_0000695,2,118751232.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_026_terminal_bench_bn-fit-modify,llm_0000700,2,116916224.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_027_terminal_bench_break-filter-js-from-html,llm_0000706,2,66322432.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_027_terminal_bench_break-filter-js-from-html,llm_0000711,2,64225280.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_028_terminal_bench_build-pov-ray,llm_0000717,3,82051072.0,accept,True,"[""(14, 2)""]",82051072.0,164102144.0,82048364.52167897,2,1,
+natural,WaferAgent-safe-state,4,nat_multi_028_terminal_bench_build-pov-ray,llm_0000725,2,69468160.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_029_terminal_bench_caffe-cifar-10,llm_0000731,2,71827456.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_029_terminal_bench_caffe-cifar-10,llm_0000736,2,69992448.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_030_terminal_bench_cancel-async-tasks,llm_0000742,2,66846720.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_030_terminal_bench_cancel-async-tasks,llm_0000747,2,65011712.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_031_terminal_bench_chess-best-move,llm_0000753,3,51118080.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,3,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_031_terminal_bench_chess-best-move,llm_0000761,2,49283072.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_032_terminal_bench_circuit-fibsqrt,llm_0000767,5,112984064.0,accept,True,"[""(10, 12)""]",112984064.0,338952192.0,225962994.2956609,3,2,
+natural,WaferAgent-safe-state,4,nat_multi_032_terminal_bench_circuit-fibsqrt,llm_0000778,2,109314048.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_032_terminal_bench_circuit-fibsqrt,llm_0000781,2,109314048.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_033_terminal_bench_cobol-modernization,llm_0000787,4,128712704.0,accept,True,"[""(8, 4)""]",128712704.0,386138112.0,257418745.46816733,3,1,
+natural,WaferAgent-safe-state,4,nat_multi_033_terminal_bench_cobol-modernization,llm_0000795,2,117178368.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_033_terminal_bench_cobol-modernization,llm_0000798,2,117178368.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_034_terminal_bench_code-from-image,llm_0000804,5,51642368.0,accept,True,"[""(13, 7)""]",51642368.0,154927104.0,103283663.47168836,3,2,
+natural,WaferAgent-safe-state,4,nat_multi_034_terminal_bench_code-from-image,llm_0000815,2,49807360.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_034_terminal_bench_code-from-image,llm_0000818,2,49807360.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_035_terminal_bench_compile-compcert,llm_0000824,5,63963136.0,accept,True,"[""(13, 13)""]",63963136.0,191889408.0,127924626.65882756,3,2,
+natural,WaferAgent-safe-state,4,nat_multi_035_terminal_bench_compile-compcert,llm_0000835,2,51380224.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+natural,WaferAgent-safe-state,4,nat_multi_035_terminal_bench_compile-compcert,llm_0000838,2,51380224.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_000_terminal_bench_fix-git,llm_0000310,3,41156608.0,accept,True,"[""(11, 3)""]",41156608.0,82313216.0,41156049.78098507,2,1,
+all,WaferAgent-safe-state,0,nat_multi_000_terminal_bench_fix-git,llm_0000318,2,39321600.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_001_terminal_bench_git-leak-recovery,llm_0000324,2,74186752.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_001_terminal_bench_git-leak-recovery,llm_0000329,2,62652416.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_002_terminal_bench_git-multibranch,llm_0000335,4,109576192.0,accept,True,"[""(4, 13)""]",109576192.0,219152384.0,109572235.074398,2,2,
+all,WaferAgent-safe-state,0,nat_multi_002_terminal_bench_git-multibranch,llm_0000343,2,98828288.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_002_terminal_bench_git-multibranch,llm_0000346,2,98828288.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_003_terminal_bench_polyglot-c-py,llm_0000352,3,73138176.0,accept,True,"[""(13, 11)""]",73138176.0,146276352.0,73136413.15662539,2,1,
+all,WaferAgent-safe-state,0,nat_multi_003_terminal_bench_polyglot-c-py,llm_0000360,2,68419584.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_004_terminal_bench_custom-memory-heap-crash,llm_0000366,3,106168320.0,accept,True,"[""(14, 11)""]",106168320.0,212336640.0,106164605.3716612,2,1,
+all,WaferAgent-safe-state,0,nat_multi_004_terminal_bench_custom-memory-heap-crash,llm_0000374,2,104333312.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_005_terminal_bench_log-summary-date-ranges,llm_0000380,3,132907008.0,accept,True,"[""(3, 8)""]",132907008.0,265814016.0,132901186.68312845,2,1,
+all,WaferAgent-safe-state,0,nat_multi_005_terminal_bench_log-summary-date-ranges,llm_0000388,2,131072000.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_006_terminal_bench_gcode-to-text,llm_0000394,4,47448064.0,accept,True,"[""(6, 6)""]",47448064.0,142344192.0,94895386.07078797,3,1,
+all,WaferAgent-safe-state,0,nat_multi_006_terminal_bench_gcode-to-text,llm_0000402,2,45613056.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_006_terminal_bench_gcode-to-text,llm_0000405,2,45613056.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_007_terminal_bench_financial-document-processor,llm_0000411,4,100925440.0,accept,True,"[""(2, 10)""]",100925440.0,302776320.0,201847523.18984595,3,1,
+all,WaferAgent-safe-state,0,nat_multi_007_terminal_bench_financial-document-processor,llm_0000419,2,99090432.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_007_terminal_bench_financial-document-processor,llm_0000422,2,99090432.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_008_terminal_bench_multi-source-data-merger,llm_0000428,4,167247872.0,accept,True,"[""(5, 13)""]",167247872.0,334495744.0,167238653.788279,2,2,
+all,WaferAgent-safe-state,0,nat_multi_008_terminal_bench_multi-source-data-merger,llm_0000436,2,159645696.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_008_terminal_bench_multi-source-data-merger,llm_0000439,2,159645696.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_009_terminal_bench_nginx-request-logging,llm_0000445,2,160169984.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_009_terminal_bench_nginx-request-logging,llm_0000450,2,148635648.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_010_terminal_bench_modernize-scientific-stack,llm_0000456,3,114032640.0,accept,True,"[""(13, 3)""]",114032640.0,228065280.0,114028354.67430323,2,1,
+all,WaferAgent-safe-state,0,nat_multi_010_terminal_bench_modernize-scientific-stack,llm_0000464,2,112197632.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_011_terminal_bench_merge-diff-arc-agi-task,llm_0000470,5,127664128.0,accept,True,"[""(2, 4)""]",127664128.0,382992384.0,255322884.89993304,3,2,
+all,WaferAgent-safe-state,0,nat_multi_011_terminal_bench_merge-diff-arc-agi-task,llm_0000481,2,125829120.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_011_terminal_bench_merge-diff-arc-agi-task,llm_0000484,2,125829120.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_012_terminal_bench_largest-eigenval,llm_0000490,4,82575360.0,accept,True,"[""(3, 8)""]",82575360.0,247726080.0,165144856.08464706,3,1,
+all,WaferAgent-safe-state,0,nat_multi_012_terminal_bench_largest-eigenval,llm_0000498,2,78118912.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_012_terminal_bench_largest-eigenval,llm_0000501,2,78118912.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_013_terminal_bench_hf-model-inference,llm_0000507,5,129236992.0,accept,True,"[""(2, 0)""]",129236992.0,387710976.0,258468479.73721617,3,2,
+all,WaferAgent-safe-state,0,nat_multi_013_terminal_bench_hf-model-inference,llm_0000518,2,118489088.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_013_terminal_bench_hf-model-inference,llm_0000521,2,118489088.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_014_terminal_bench_filter-js-from-html,llm_0000527,4,71565312.0,accept,True,"[""(14, 3)""]",71565312.0,143130624.0,71563624.16256386,2,2,
+all,WaferAgent-safe-state,0,nat_multi_014_terminal_bench_filter-js-from-html,llm_0000535,2,64225280.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_014_terminal_bench_filter-js-from-html,llm_0000538,2,64225280.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_015_terminal_bench_db-wal-recovery,llm_0000544,3,91750400.0,accept,True,"[""(2, 11)""]",91750400.0,183500800.0,91747625.7767322,2,1,
+all,WaferAgent-safe-state,0,nat_multi_015_terminal_bench_db-wal-recovery,llm_0000552,2,80216064.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_016_terminal_bench_build-cython-ext,llm_0000558,4,150470656.0,accept,True,"[""(13, 12)""]",150470656.0,451411968.0,300933850.4490989,3,1,
+all,WaferAgent-safe-state,0,nat_multi_016_terminal_bench_build-cython-ext,llm_0000566,2,137887744.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_016_terminal_bench_build-cython-ext,llm_0000569,2,137887744.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_017_terminal_bench_build-pmars,llm_0000575,3,69468160.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,3,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_017_terminal_bench_build-pmars,llm_0000583,2,67633152.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_018_terminal_bench_adaptive-rejection-sampler,llm_0000589,3,158597120.0,accept,True,"[""(1, 0)""]",158597120.0,317194240.0,158588830.73410937,2,1,
+all,WaferAgent-safe-state,0,nat_multi_018_terminal_bench_adaptive-rejection-sampler,llm_0000597,2,156762112.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_019_terminal_bench_vulnerable-secret,llm_0000603,3,60293120.0,accept,True,"[""(10, 13)""]",60293120.0,120586240.0,60291921.98848271,2,1,
+all,WaferAgent-safe-state,0,nat_multi_019_terminal_bench_vulnerable-secret,llm_0000611,2,53739520.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_020_terminal_bench_video-processing,llm_0000617,2,121110528.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_020_terminal_bench_video-processing,llm_0000622,2,112984064.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_021_terminal_bench_openssl-selfsigned-cert,llm_0000628,5,128974848.0,accept,True,"[""(7, 2)""]",128974848.0,386924544.0,257944214.04423591,3,2,
+all,WaferAgent-safe-state,0,nat_multi_021_terminal_bench_openssl-selfsigned-cert,llm_0000639,2,116391936.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_021_terminal_bench_openssl-selfsigned-cert,llm_0000642,2,116391936.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_022_terminal_bench_path-tracing,llm_0000648,2,83623936.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_022_terminal_bench_path-tracing,llm_0000653,2,81788928.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_023_terminal_bench_headless-terminal,llm_0000659,2,81002496.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_023_terminal_bench_headless-terminal,llm_0000664,2,71565312.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_024_terminal_bench_dna-insert,llm_0000670,2,103022592.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_024_terminal_bench_dna-insert,llm_0000675,2,101187584.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_025_terminal_bench_query-optimize,llm_0000681,3,64487424.0,accept,True,"[""(15, 2)""]",64487424.0,128974848.0,64486053.51105898,2,1,
+all,WaferAgent-safe-state,0,nat_multi_025_terminal_bench_query-optimize,llm_0000689,2,62652416.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_026_terminal_bench_bn-fit-modify,llm_0000695,2,118751232.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_026_terminal_bench_bn-fit-modify,llm_0000700,2,116916224.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_027_terminal_bench_break-filter-js-from-html,llm_0000706,2,66322432.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_027_terminal_bench_break-filter-js-from-html,llm_0000711,2,64225280.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_028_terminal_bench_build-pov-ray,llm_0000717,3,82051072.0,accept,True,"[""(6, 13)""]",82051072.0,164102144.0,82048853.32343408,2,1,
+all,WaferAgent-safe-state,0,nat_multi_028_terminal_bench_build-pov-ray,llm_0000725,2,69468160.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_029_terminal_bench_caffe-cifar-10,llm_0000731,2,71827456.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_029_terminal_bench_caffe-cifar-10,llm_0000736,2,69992448.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_030_terminal_bench_cancel-async-tasks,llm_0000742,2,66846720.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_030_terminal_bench_cancel-async-tasks,llm_0000747,2,65011712.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_031_terminal_bench_chess-best-move,llm_0000753,3,51118080.0,accept,True,"[""(8, 14)""]",51118080.0,102236160.0,51117218.85845095,2,1,
+all,WaferAgent-safe-state,0,nat_multi_031_terminal_bench_chess-best-move,llm_0000761,2,49283072.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_032_terminal_bench_circuit-fibsqrt,llm_0000767,5,112984064.0,accept,True,"[""(8, 8)""]",112984064.0,338952192.0,225963921.12254325,3,2,
+all,WaferAgent-safe-state,0,nat_multi_032_terminal_bench_circuit-fibsqrt,llm_0000778,2,109314048.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_032_terminal_bench_circuit-fibsqrt,llm_0000781,2,109314048.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_033_terminal_bench_cobol-modernization,llm_0000787,4,128712704.0,accept,True,"[""(1, 13)""]",128712704.0,386138112.0,257419948.30596223,3,1,
+all,WaferAgent-safe-state,0,nat_multi_033_terminal_bench_cobol-modernization,llm_0000795,2,117178368.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_033_terminal_bench_cobol-modernization,llm_0000798,2,117178368.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_034_terminal_bench_code-from-image,llm_0000804,5,51642368.0,accept,True,"[""(8, 9)""]",51642368.0,154927104.0,103283857.10342205,3,2,
+all,WaferAgent-safe-state,0,nat_multi_034_terminal_bench_code-from-image,llm_0000815,2,49807360.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_034_terminal_bench_code-from-image,llm_0000818,2,49807360.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_035_terminal_bench_compile-compcert,llm_0000824,5,63963136.0,accept,True,"[""(7, 13)""]",63963136.0,191889408.0,127924923.70484512,3,2,
+all,WaferAgent-safe-state,0,nat_multi_035_terminal_bench_compile-compcert,llm_0000835,2,51380224.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,nat_multi_035_terminal_bench_compile-compcert,llm_0000838,2,51380224.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,ctrl_fanout_000_d2_fix-git,llm_0000849,2,61603840.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,ctrl_fanout_000_d4_fix-git,llm_0000855,4,61603840.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,4,negative_saving
+all,WaferAgent-safe-state,0,ctrl_fanout_000_d8_fix-git,llm_0000863,8,61603840.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,8,negative_saving
+all,WaferAgent-safe-state,0,ctrl_fanout_001_d2_git-leak-recovery,llm_0000880,2,106692608.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,ctrl_fanout_001_d4_git-leak-recovery,llm_0000886,4,106692608.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,4,negative_saving
+all,WaferAgent-safe-state,0,ctrl_fanout_001_d8_git-leak-recovery,llm_0000894,8,106692608.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,8,negative_saving
+all,WaferAgent-safe-state,0,ctrl_fanout_002_d2_git-multibranch,llm_0000911,2,157810688.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,ctrl_fanout_002_d4_git-multibranch,llm_0000917,4,157810688.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,4,negative_saving
+all,WaferAgent-safe-state,0,ctrl_fanout_002_d8_git-multibranch,llm_0000925,8,157810688.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,8,negative_saving
+all,WaferAgent-safe-state,0,ctrl_fanout_003_d2_polyglot-c-py,llm_0000942,2,116654080.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,0,ctrl_fanout_003_d4_polyglot-c-py,llm_0000948,4,116654080.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,4,negative_saving
+all,WaferAgent-safe-state,0,ctrl_fanout_003_d8_polyglot-c-py,llm_0000956,8,116654080.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,8,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_000_terminal_bench_fix-git,llm_0000310,3,41156608.0,accept,True,"[""(9, 2)""]",41156608.0,82313216.0,41156049.78098507,2,1,
+all,WaferAgent-safe-state,1,nat_multi_000_terminal_bench_fix-git,llm_0000318,2,39321600.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_001_terminal_bench_git-leak-recovery,llm_0000324,2,74186752.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_001_terminal_bench_git-leak-recovery,llm_0000329,2,62652416.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_002_terminal_bench_git-multibranch,llm_0000335,4,109576192.0,accept,True,"[""(8, 7)""]",109576192.0,219152384.0,109572235.074398,2,2,
+all,WaferAgent-safe-state,1,nat_multi_002_terminal_bench_git-multibranch,llm_0000343,2,98828288.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_002_terminal_bench_git-multibranch,llm_0000346,2,98828288.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_003_terminal_bench_polyglot-c-py,llm_0000352,3,73138176.0,accept,True,"[""(11, 4)""]",73138176.0,146276352.0,73136413.15662539,2,1,
+all,WaferAgent-safe-state,1,nat_multi_003_terminal_bench_polyglot-c-py,llm_0000360,2,68419584.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_004_terminal_bench_custom-memory-heap-crash,llm_0000366,3,106168320.0,accept,True,"[""(11, 11)""]",106168320.0,212336640.0,106164605.3716612,2,1,
+all,WaferAgent-safe-state,1,nat_multi_004_terminal_bench_custom-memory-heap-crash,llm_0000374,2,104333312.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_005_terminal_bench_log-summary-date-ranges,llm_0000380,3,132907008.0,accept,True,"[""(15, 5)""]",132907008.0,265814016.0,132901186.68312845,2,1,
+all,WaferAgent-safe-state,1,nat_multi_005_terminal_bench_log-summary-date-ranges,llm_0000388,2,131072000.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_006_terminal_bench_gcode-to-text,llm_0000394,4,47448064.0,accept,True,"[""(4, 5)""]",47448064.0,142344192.0,94895386.07078797,3,1,
+all,WaferAgent-safe-state,1,nat_multi_006_terminal_bench_gcode-to-text,llm_0000402,2,45613056.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_006_terminal_bench_gcode-to-text,llm_0000405,2,45613056.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_007_terminal_bench_financial-document-processor,llm_0000411,4,100925440.0,accept,True,"[""(13, 10)""]",100925440.0,302776320.0,201847523.18984595,3,1,
+all,WaferAgent-safe-state,1,nat_multi_007_terminal_bench_financial-document-processor,llm_0000419,2,99090432.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_007_terminal_bench_financial-document-processor,llm_0000422,2,99090432.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_008_terminal_bench_multi-source-data-merger,llm_0000428,4,167247872.0,accept,True,"[""(6, 10)""]",167247872.0,334495744.0,167238653.788279,2,2,
+all,WaferAgent-safe-state,1,nat_multi_008_terminal_bench_multi-source-data-merger,llm_0000436,2,159645696.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_008_terminal_bench_multi-source-data-merger,llm_0000439,2,159645696.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_009_terminal_bench_nginx-request-logging,llm_0000445,2,160169984.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_009_terminal_bench_nginx-request-logging,llm_0000450,2,148635648.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_010_terminal_bench_modernize-scientific-stack,llm_0000456,3,114032640.0,accept,True,"[""(2, 11)""]",114032640.0,228065280.0,114028354.67430323,2,1,
+all,WaferAgent-safe-state,1,nat_multi_010_terminal_bench_modernize-scientific-stack,llm_0000464,2,112197632.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_011_terminal_bench_merge-diff-arc-agi-task,llm_0000470,5,127664128.0,accept,True,"[""(12, 4)""]",127664128.0,382992384.0,255322884.89993304,3,2,
+all,WaferAgent-safe-state,1,nat_multi_011_terminal_bench_merge-diff-arc-agi-task,llm_0000481,2,125829120.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_011_terminal_bench_merge-diff-arc-agi-task,llm_0000484,2,125829120.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_012_terminal_bench_largest-eigenval,llm_0000490,4,82575360.0,accept,True,"[""(7, 2)""]",82575360.0,247726080.0,165148472.87915307,3,1,
+all,WaferAgent-safe-state,1,nat_multi_012_terminal_bench_largest-eigenval,llm_0000498,2,78118912.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_012_terminal_bench_largest-eigenval,llm_0000501,2,78118912.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_013_terminal_bench_hf-model-inference,llm_0000507,5,129236992.0,accept,True,"[""(7, 11)""]",129236992.0,387710976.0,258468479.73721617,3,2,
+all,WaferAgent-safe-state,1,nat_multi_013_terminal_bench_hf-model-inference,llm_0000518,2,118489088.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_013_terminal_bench_hf-model-inference,llm_0000521,2,118489088.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_014_terminal_bench_filter-js-from-html,llm_0000527,4,71565312.0,accept,True,"[""(12, 4)""]",71565312.0,143130624.0,71560613.25841954,2,2,
+all,WaferAgent-safe-state,1,nat_multi_014_terminal_bench_filter-js-from-html,llm_0000535,2,64225280.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_014_terminal_bench_filter-js-from-html,llm_0000538,2,64225280.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_015_terminal_bench_db-wal-recovery,llm_0000544,3,91750400.0,accept,True,"[""(0, 14)""]",91750400.0,183500800.0,91747625.7767322,2,1,
+all,WaferAgent-safe-state,1,nat_multi_015_terminal_bench_db-wal-recovery,llm_0000552,2,80216064.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_016_terminal_bench_build-cython-ext,llm_0000558,4,150470656.0,accept,True,"[""(13, 1)""]",150470656.0,451411968.0,300933850.4490989,3,1,
+all,WaferAgent-safe-state,1,nat_multi_016_terminal_bench_build-cython-ext,llm_0000566,2,137887744.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_016_terminal_bench_build-cython-ext,llm_0000569,2,137887744.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_017_terminal_bench_build-pmars,llm_0000575,3,69468160.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,3,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_017_terminal_bench_build-pmars,llm_0000583,2,67633152.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_018_terminal_bench_adaptive-rejection-sampler,llm_0000589,3,158597120.0,accept,True,"[""(7, 5)""]",158597120.0,317194240.0,158588830.73410937,2,1,
+all,WaferAgent-safe-state,1,nat_multi_018_terminal_bench_adaptive-rejection-sampler,llm_0000597,2,156762112.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_019_terminal_bench_vulnerable-secret,llm_0000603,3,60293120.0,accept,True,"[""(2, 0)""]",60293120.0,120586240.0,60291921.98848271,2,1,
+all,WaferAgent-safe-state,1,nat_multi_019_terminal_bench_vulnerable-secret,llm_0000611,2,53739520.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_020_terminal_bench_video-processing,llm_0000617,2,121110528.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_020_terminal_bench_video-processing,llm_0000622,2,112984064.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_021_terminal_bench_openssl-selfsigned-cert,llm_0000628,5,128974848.0,accept,True,"[""(10, 4)""]",128974848.0,386924544.0,257944214.04423591,3,2,
+all,WaferAgent-safe-state,1,nat_multi_021_terminal_bench_openssl-selfsigned-cert,llm_0000639,2,116391936.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_021_terminal_bench_openssl-selfsigned-cert,llm_0000642,2,116391936.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_022_terminal_bench_path-tracing,llm_0000648,2,83623936.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_022_terminal_bench_path-tracing,llm_0000653,2,81788928.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_023_terminal_bench_headless-terminal,llm_0000659,2,81002496.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_023_terminal_bench_headless-terminal,llm_0000664,2,71565312.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_024_terminal_bench_dna-insert,llm_0000670,2,103022592.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_024_terminal_bench_dna-insert,llm_0000675,2,101187584.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_025_terminal_bench_query-optimize,llm_0000681,3,64487424.0,accept,True,"[""(0, 11)""]",64487424.0,128974848.0,64486053.51105898,2,1,
+all,WaferAgent-safe-state,1,nat_multi_025_terminal_bench_query-optimize,llm_0000689,2,62652416.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_026_terminal_bench_bn-fit-modify,llm_0000695,2,118751232.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_026_terminal_bench_bn-fit-modify,llm_0000700,2,116916224.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_027_terminal_bench_break-filter-js-from-html,llm_0000706,2,66322432.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_027_terminal_bench_break-filter-js-from-html,llm_0000711,2,64225280.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_028_terminal_bench_build-pov-ray,llm_0000717,3,82051072.0,accept,True,"[""(6, 12)""]",82051072.0,164102144.0,82048853.32343408,2,1,
+all,WaferAgent-safe-state,1,nat_multi_028_terminal_bench_build-pov-ray,llm_0000725,2,69468160.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_029_terminal_bench_caffe-cifar-10,llm_0000731,2,71827456.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_029_terminal_bench_caffe-cifar-10,llm_0000736,2,69992448.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_030_terminal_bench_cancel-async-tasks,llm_0000742,2,66846720.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_030_terminal_bench_cancel-async-tasks,llm_0000747,2,65011712.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_031_terminal_bench_chess-best-move,llm_0000753,3,51118080.0,accept,True,"[""(1, 3)""]",51118080.0,102236160.0,51117218.85845095,2,1,
+all,WaferAgent-safe-state,1,nat_multi_031_terminal_bench_chess-best-move,llm_0000761,2,49283072.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_032_terminal_bench_circuit-fibsqrt,llm_0000767,5,112984064.0,accept,True,"[""(10, 3)""]",112984064.0,338952192.0,225963921.12254325,3,2,
+all,WaferAgent-safe-state,1,nat_multi_032_terminal_bench_circuit-fibsqrt,llm_0000778,2,109314048.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_032_terminal_bench_circuit-fibsqrt,llm_0000781,2,109314048.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_033_terminal_bench_cobol-modernization,llm_0000787,4,128712704.0,accept,True,"[""(10, 7)""]",128712704.0,386138112.0,257419948.30596223,3,1,
+all,WaferAgent-safe-state,1,nat_multi_033_terminal_bench_cobol-modernization,llm_0000795,2,117178368.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_033_terminal_bench_cobol-modernization,llm_0000798,2,117178368.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_034_terminal_bench_code-from-image,llm_0000804,5,51642368.0,accept,True,"[""(4, 11)""]",51642368.0,154927104.0,103283857.10342205,3,2,
+all,WaferAgent-safe-state,1,nat_multi_034_terminal_bench_code-from-image,llm_0000815,2,49807360.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_034_terminal_bench_code-from-image,llm_0000818,2,49807360.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_035_terminal_bench_compile-compcert,llm_0000824,5,63963136.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,5,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_035_terminal_bench_compile-compcert,llm_0000835,2,51380224.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,nat_multi_035_terminal_bench_compile-compcert,llm_0000838,2,51380224.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,ctrl_fanout_000_d2_fix-git,llm_0000849,2,61603840.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,ctrl_fanout_000_d4_fix-git,llm_0000855,4,61603840.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,4,negative_saving
+all,WaferAgent-safe-state,1,ctrl_fanout_000_d8_fix-git,llm_0000863,8,61603840.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,8,negative_saving
+all,WaferAgent-safe-state,1,ctrl_fanout_001_d2_git-leak-recovery,llm_0000880,2,106692608.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,ctrl_fanout_001_d4_git-leak-recovery,llm_0000886,4,106692608.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,4,negative_saving
+all,WaferAgent-safe-state,1,ctrl_fanout_001_d8_git-leak-recovery,llm_0000894,8,106692608.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,8,negative_saving
+all,WaferAgent-safe-state,1,ctrl_fanout_002_d2_git-multibranch,llm_0000911,2,157810688.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,ctrl_fanout_002_d4_git-multibranch,llm_0000917,4,157810688.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,4,negative_saving
+all,WaferAgent-safe-state,1,ctrl_fanout_002_d8_git-multibranch,llm_0000925,8,157810688.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,8,negative_saving
+all,WaferAgent-safe-state,1,ctrl_fanout_003_d2_polyglot-c-py,llm_0000942,2,116654080.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,1,ctrl_fanout_003_d4_polyglot-c-py,llm_0000948,4,116654080.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,4,negative_saving
+all,WaferAgent-safe-state,1,ctrl_fanout_003_d8_polyglot-c-py,llm_0000956,8,116654080.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,8,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_000_terminal_bench_fix-git,llm_0000310,3,41156608.0,accept,True,"[""(14, 7)""]",41156608.0,82313216.0,41156049.78098507,2,1,
+all,WaferAgent-safe-state,2,nat_multi_000_terminal_bench_fix-git,llm_0000318,2,39321600.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_001_terminal_bench_git-leak-recovery,llm_0000324,2,74186752.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_001_terminal_bench_git-leak-recovery,llm_0000329,2,62652416.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_002_terminal_bench_git-multibranch,llm_0000335,4,109576192.0,accept,True,"[""(9, 11)""]",109576192.0,219152384.0,109572235.074398,2,2,
+all,WaferAgent-safe-state,2,nat_multi_002_terminal_bench_git-multibranch,llm_0000343,2,98828288.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_002_terminal_bench_git-multibranch,llm_0000346,2,98828288.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_003_terminal_bench_polyglot-c-py,llm_0000352,3,73138176.0,accept,True,"[""(11, 4)""]",73138176.0,146276352.0,73136413.15662539,2,1,
+all,WaferAgent-safe-state,2,nat_multi_003_terminal_bench_polyglot-c-py,llm_0000360,2,68419584.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_004_terminal_bench_custom-memory-heap-crash,llm_0000366,3,106168320.0,accept,True,"[""(4, 6)""]",106168320.0,212336640.0,106164605.3716612,2,1,
+all,WaferAgent-safe-state,2,nat_multi_004_terminal_bench_custom-memory-heap-crash,llm_0000374,2,104333312.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_005_terminal_bench_log-summary-date-ranges,llm_0000380,3,132907008.0,accept,True,"[""(2, 4)""]",132907008.0,265814016.0,132901186.68312845,2,1,
+all,WaferAgent-safe-state,2,nat_multi_005_terminal_bench_log-summary-date-ranges,llm_0000388,2,131072000.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_006_terminal_bench_gcode-to-text,llm_0000394,4,47448064.0,accept,True,"[""(10, 5)""]",47448064.0,142344192.0,94895386.07078797,3,1,
+all,WaferAgent-safe-state,2,nat_multi_006_terminal_bench_gcode-to-text,llm_0000402,2,45613056.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_006_terminal_bench_gcode-to-text,llm_0000405,2,45613056.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_007_terminal_bench_financial-document-processor,llm_0000411,4,100925440.0,accept,True,"[""(13, 13)""]",100925440.0,302776320.0,201847523.18984595,3,1,
+all,WaferAgent-safe-state,2,nat_multi_007_terminal_bench_financial-document-processor,llm_0000419,2,99090432.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_007_terminal_bench_financial-document-processor,llm_0000422,2,99090432.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_008_terminal_bench_multi-source-data-merger,llm_0000428,4,167247872.0,accept,True,"[""(14, 3)""]",167247872.0,334495744.0,167238653.788279,2,2,
+all,WaferAgent-safe-state,2,nat_multi_008_terminal_bench_multi-source-data-merger,llm_0000436,2,159645696.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_008_terminal_bench_multi-source-data-merger,llm_0000439,2,159645696.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_009_terminal_bench_nginx-request-logging,llm_0000445,2,160169984.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_009_terminal_bench_nginx-request-logging,llm_0000450,2,148635648.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_010_terminal_bench_modernize-scientific-stack,llm_0000456,3,114032640.0,accept,True,"[""(7, 2)""]",114032640.0,228065280.0,114028354.67430323,2,1,
+all,WaferAgent-safe-state,2,nat_multi_010_terminal_bench_modernize-scientific-stack,llm_0000464,2,112197632.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_011_terminal_bench_merge-diff-arc-agi-task,llm_0000470,5,127664128.0,accept,True,"[""(13, 3)""]",127664128.0,382992384.0,255322884.89993304,3,2,
+all,WaferAgent-safe-state,2,nat_multi_011_terminal_bench_merge-diff-arc-agi-task,llm_0000481,2,125829120.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_011_terminal_bench_merge-diff-arc-agi-task,llm_0000484,2,125829120.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_012_terminal_bench_largest-eigenval,llm_0000490,4,82575360.0,accept,True,"[""(4, 9)""]",82575360.0,247726080.0,165148472.87915307,3,1,
+all,WaferAgent-safe-state,2,nat_multi_012_terminal_bench_largest-eigenval,llm_0000498,2,78118912.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_012_terminal_bench_largest-eigenval,llm_0000501,2,78118912.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_013_terminal_bench_hf-model-inference,llm_0000507,5,129236992.0,accept,True,"[""(13, 9)""]",129236992.0,387710976.0,258468479.73721617,3,2,
+all,WaferAgent-safe-state,2,nat_multi_013_terminal_bench_hf-model-inference,llm_0000518,2,118489088.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_013_terminal_bench_hf-model-inference,llm_0000521,2,118489088.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_014_terminal_bench_filter-js-from-html,llm_0000527,4,71565312.0,accept,True,"[""(6, 8)""]",71565312.0,143130624.0,71563624.16256386,2,2,
+all,WaferAgent-safe-state,2,nat_multi_014_terminal_bench_filter-js-from-html,llm_0000535,2,64225280.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_014_terminal_bench_filter-js-from-html,llm_0000538,2,64225280.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_015_terminal_bench_db-wal-recovery,llm_0000544,3,91750400.0,accept,True,"[""(8, 1)""]",91750400.0,183500800.0,91747625.7767322,2,1,
+all,WaferAgent-safe-state,2,nat_multi_015_terminal_bench_db-wal-recovery,llm_0000552,2,80216064.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_016_terminal_bench_build-cython-ext,llm_0000558,4,150470656.0,accept,True,"[""(3, 13)""]",150470656.0,451411968.0,300933850.4490989,3,1,
+all,WaferAgent-safe-state,2,nat_multi_016_terminal_bench_build-cython-ext,llm_0000566,2,137887744.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_016_terminal_bench_build-cython-ext,llm_0000569,2,137887744.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_017_terminal_bench_build-pmars,llm_0000575,3,69468160.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,3,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_017_terminal_bench_build-pmars,llm_0000583,2,67633152.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_018_terminal_bench_adaptive-rejection-sampler,llm_0000589,3,158597120.0,accept,True,"[""(1, 8)""]",158597120.0,317194240.0,158588830.73410937,2,1,
+all,WaferAgent-safe-state,2,nat_multi_018_terminal_bench_adaptive-rejection-sampler,llm_0000597,2,156762112.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_019_terminal_bench_vulnerable-secret,llm_0000603,3,60293120.0,accept,True,"[""(0, 10)""]",60293120.0,120586240.0,60291921.98848271,2,1,
+all,WaferAgent-safe-state,2,nat_multi_019_terminal_bench_vulnerable-secret,llm_0000611,2,53739520.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_020_terminal_bench_video-processing,llm_0000617,2,121110528.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_020_terminal_bench_video-processing,llm_0000622,2,112984064.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_021_terminal_bench_openssl-selfsigned-cert,llm_0000628,5,128974848.0,accept,True,"[""(4, 3)""]",128974848.0,386924544.0,257944214.04423591,3,2,
+all,WaferAgent-safe-state,2,nat_multi_021_terminal_bench_openssl-selfsigned-cert,llm_0000639,2,116391936.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_021_terminal_bench_openssl-selfsigned-cert,llm_0000642,2,116391936.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_022_terminal_bench_path-tracing,llm_0000648,2,83623936.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_022_terminal_bench_path-tracing,llm_0000653,2,81788928.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_023_terminal_bench_headless-terminal,llm_0000659,2,81002496.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_023_terminal_bench_headless-terminal,llm_0000664,2,71565312.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_024_terminal_bench_dna-insert,llm_0000670,2,103022592.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_024_terminal_bench_dna-insert,llm_0000675,2,101187584.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_025_terminal_bench_query-optimize,llm_0000681,3,64487424.0,accept,True,"[""(8, 9)""]",64487424.0,128974848.0,64486053.51105898,2,1,
+all,WaferAgent-safe-state,2,nat_multi_025_terminal_bench_query-optimize,llm_0000689,2,62652416.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_026_terminal_bench_bn-fit-modify,llm_0000695,2,118751232.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_026_terminal_bench_bn-fit-modify,llm_0000700,2,116916224.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_027_terminal_bench_break-filter-js-from-html,llm_0000706,2,66322432.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_027_terminal_bench_break-filter-js-from-html,llm_0000711,2,64225280.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_028_terminal_bench_build-pov-ray,llm_0000717,3,82051072.0,accept,True,"[""(7, 6)""]",82051072.0,164102144.0,82048853.32343408,2,1,
+all,WaferAgent-safe-state,2,nat_multi_028_terminal_bench_build-pov-ray,llm_0000725,2,69468160.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_029_terminal_bench_caffe-cifar-10,llm_0000731,2,71827456.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_029_terminal_bench_caffe-cifar-10,llm_0000736,2,69992448.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_030_terminal_bench_cancel-async-tasks,llm_0000742,2,66846720.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_030_terminal_bench_cancel-async-tasks,llm_0000747,2,65011712.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_031_terminal_bench_chess-best-move,llm_0000753,3,51118080.0,accept,True,"[""(2, 12)""]",51118080.0,102236160.0,51117218.85845095,2,1,
+all,WaferAgent-safe-state,2,nat_multi_031_terminal_bench_chess-best-move,llm_0000761,2,49283072.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_032_terminal_bench_circuit-fibsqrt,llm_0000767,5,112984064.0,accept,True,"[""(10, 2)""]",112984064.0,338952192.0,225963921.12254325,3,2,
+all,WaferAgent-safe-state,2,nat_multi_032_terminal_bench_circuit-fibsqrt,llm_0000778,2,109314048.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_032_terminal_bench_circuit-fibsqrt,llm_0000781,2,109314048.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_033_terminal_bench_cobol-modernization,llm_0000787,4,128712704.0,accept,True,"[""(0, 1)""]",128712704.0,386138112.0,257419948.30596223,3,1,
+all,WaferAgent-safe-state,2,nat_multi_033_terminal_bench_cobol-modernization,llm_0000795,2,117178368.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_033_terminal_bench_cobol-modernization,llm_0000798,2,117178368.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_034_terminal_bench_code-from-image,llm_0000804,5,51642368.0,accept,True,"[""(4, 11)""]",51642368.0,154927104.0,103283857.10342205,3,2,
+all,WaferAgent-safe-state,2,nat_multi_034_terminal_bench_code-from-image,llm_0000815,2,49807360.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_034_terminal_bench_code-from-image,llm_0000818,2,49807360.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_035_terminal_bench_compile-compcert,llm_0000824,5,63963136.0,accept,True,"[""(11, 6)""]",63963136.0,191889408.0,127924923.70484512,3,2,
+all,WaferAgent-safe-state,2,nat_multi_035_terminal_bench_compile-compcert,llm_0000835,2,51380224.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,nat_multi_035_terminal_bench_compile-compcert,llm_0000838,2,51380224.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,ctrl_fanout_000_d2_fix-git,llm_0000849,2,61603840.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,ctrl_fanout_000_d4_fix-git,llm_0000855,4,61603840.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,4,negative_saving
+all,WaferAgent-safe-state,2,ctrl_fanout_000_d8_fix-git,llm_0000863,8,61603840.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,8,negative_saving
+all,WaferAgent-safe-state,2,ctrl_fanout_001_d2_git-leak-recovery,llm_0000880,2,106692608.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,ctrl_fanout_001_d4_git-leak-recovery,llm_0000886,4,106692608.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,4,negative_saving
+all,WaferAgent-safe-state,2,ctrl_fanout_001_d8_git-leak-recovery,llm_0000894,8,106692608.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,8,negative_saving
+all,WaferAgent-safe-state,2,ctrl_fanout_002_d2_git-multibranch,llm_0000911,2,157810688.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,ctrl_fanout_002_d4_git-multibranch,llm_0000917,4,157810688.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,4,negative_saving
+all,WaferAgent-safe-state,2,ctrl_fanout_002_d8_git-multibranch,llm_0000925,8,157810688.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,8,negative_saving
+all,WaferAgent-safe-state,2,ctrl_fanout_003_d2_polyglot-c-py,llm_0000942,2,116654080.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,2,ctrl_fanout_003_d4_polyglot-c-py,llm_0000948,4,116654080.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,4,negative_saving
+all,WaferAgent-safe-state,2,ctrl_fanout_003_d8_polyglot-c-py,llm_0000956,8,116654080.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,8,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_000_terminal_bench_fix-git,llm_0000310,3,41156608.0,accept,True,"[""(4, 11)""]",41156608.0,82313216.0,41156049.78098507,2,1,
+all,WaferAgent-safe-state,3,nat_multi_000_terminal_bench_fix-git,llm_0000318,2,39321600.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_001_terminal_bench_git-leak-recovery,llm_0000324,2,74186752.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_001_terminal_bench_git-leak-recovery,llm_0000329,2,62652416.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_002_terminal_bench_git-multibranch,llm_0000335,4,109576192.0,accept,True,"[""(15, 1)""]",109576192.0,219152384.0,109572235.074398,2,2,
+all,WaferAgent-safe-state,3,nat_multi_002_terminal_bench_git-multibranch,llm_0000343,2,98828288.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_002_terminal_bench_git-multibranch,llm_0000346,2,98828288.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_003_terminal_bench_polyglot-c-py,llm_0000352,3,73138176.0,accept,True,"[""(3, 1)""]",73138176.0,146276352.0,73136413.15662539,2,1,
+all,WaferAgent-safe-state,3,nat_multi_003_terminal_bench_polyglot-c-py,llm_0000360,2,68419584.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_004_terminal_bench_custom-memory-heap-crash,llm_0000366,3,106168320.0,accept,True,"[""(10, 2)""]",106168320.0,212336640.0,106164605.3716612,2,1,
+all,WaferAgent-safe-state,3,nat_multi_004_terminal_bench_custom-memory-heap-crash,llm_0000374,2,104333312.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_005_terminal_bench_log-summary-date-ranges,llm_0000380,3,132907008.0,accept,True,"[""(9, 4)""]",132907008.0,265814016.0,132901186.68312845,2,1,
+all,WaferAgent-safe-state,3,nat_multi_005_terminal_bench_log-summary-date-ranges,llm_0000388,2,131072000.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_006_terminal_bench_gcode-to-text,llm_0000394,4,47448064.0,accept,True,"[""(12, 10)""]",47448064.0,142344192.0,94895386.07078797,3,1,
+all,WaferAgent-safe-state,3,nat_multi_006_terminal_bench_gcode-to-text,llm_0000402,2,45613056.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_006_terminal_bench_gcode-to-text,llm_0000405,2,45613056.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_007_terminal_bench_financial-document-processor,llm_0000411,4,100925440.0,accept,True,"[""(3, 4)""]",100925440.0,302776320.0,201847523.18984595,3,1,
+all,WaferAgent-safe-state,3,nat_multi_007_terminal_bench_financial-document-processor,llm_0000419,2,99090432.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_007_terminal_bench_financial-document-processor,llm_0000422,2,99090432.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_008_terminal_bench_multi-source-data-merger,llm_0000428,4,167247872.0,accept,True,"[""(0, 5)""]",167247872.0,334495744.0,167238653.788279,2,2,
+all,WaferAgent-safe-state,3,nat_multi_008_terminal_bench_multi-source-data-merger,llm_0000436,2,159645696.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_008_terminal_bench_multi-source-data-merger,llm_0000439,2,159645696.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_009_terminal_bench_nginx-request-logging,llm_0000445,2,160169984.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_009_terminal_bench_nginx-request-logging,llm_0000450,2,148635648.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_010_terminal_bench_modernize-scientific-stack,llm_0000456,3,114032640.0,accept,True,"[""(15, 9)""]",114032640.0,228065280.0,114028354.67430323,2,1,
+all,WaferAgent-safe-state,3,nat_multi_010_terminal_bench_modernize-scientific-stack,llm_0000464,2,112197632.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_011_terminal_bench_merge-diff-arc-agi-task,llm_0000470,5,127664128.0,accept,True,"[""(14, 4)""]",127664128.0,382992384.0,255322884.89993304,3,2,
+all,WaferAgent-safe-state,3,nat_multi_011_terminal_bench_merge-diff-arc-agi-task,llm_0000481,2,125829120.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_011_terminal_bench_merge-diff-arc-agi-task,llm_0000484,2,125829120.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_012_terminal_bench_largest-eigenval,llm_0000490,4,82575360.0,accept,True,"[""(14, 14)""]",82575360.0,247726080.0,165148472.87915307,3,1,
+all,WaferAgent-safe-state,3,nat_multi_012_terminal_bench_largest-eigenval,llm_0000498,2,78118912.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_012_terminal_bench_largest-eigenval,llm_0000501,2,78118912.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_013_terminal_bench_hf-model-inference,llm_0000507,5,129236992.0,accept,True,"[""(10, 2)""]",129236992.0,387710976.0,258463957.9797569,3,2,
+all,WaferAgent-safe-state,3,nat_multi_013_terminal_bench_hf-model-inference,llm_0000518,2,118489088.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_013_terminal_bench_hf-model-inference,llm_0000521,2,118489088.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_014_terminal_bench_filter-js-from-html,llm_0000527,4,71565312.0,accept,True,"[""(1, 5)""]",71565312.0,143130624.0,71563624.16256386,2,2,
+all,WaferAgent-safe-state,3,nat_multi_014_terminal_bench_filter-js-from-html,llm_0000535,2,64225280.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_014_terminal_bench_filter-js-from-html,llm_0000538,2,64225280.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_015_terminal_bench_db-wal-recovery,llm_0000544,3,91750400.0,accept,True,"[""(11, 12)""]",91750400.0,183500800.0,91747625.7767322,2,1,
+all,WaferAgent-safe-state,3,nat_multi_015_terminal_bench_db-wal-recovery,llm_0000552,2,80216064.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_016_terminal_bench_build-cython-ext,llm_0000558,4,150470656.0,accept,True,"[""(1, 0)""]",150470656.0,451411968.0,300933850.4490989,3,1,
+all,WaferAgent-safe-state,3,nat_multi_016_terminal_bench_build-cython-ext,llm_0000566,2,137887744.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_016_terminal_bench_build-cython-ext,llm_0000569,2,137887744.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_017_terminal_bench_build-pmars,llm_0000575,3,69468160.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,3,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_017_terminal_bench_build-pmars,llm_0000583,2,67633152.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_018_terminal_bench_adaptive-rejection-sampler,llm_0000589,3,158597120.0,accept,True,"[""(3, 14)""]",158597120.0,317194240.0,158588830.73410937,2,1,
+all,WaferAgent-safe-state,3,nat_multi_018_terminal_bench_adaptive-rejection-sampler,llm_0000597,2,156762112.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_019_terminal_bench_vulnerable-secret,llm_0000603,3,60293120.0,accept,True,"[""(11, 12)""]",60293120.0,120586240.0,60290098.92747816,2,1,
+all,WaferAgent-safe-state,3,nat_multi_019_terminal_bench_vulnerable-secret,llm_0000611,2,53739520.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_020_terminal_bench_video-processing,llm_0000617,2,121110528.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_020_terminal_bench_video-processing,llm_0000622,2,112984064.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_021_terminal_bench_openssl-selfsigned-cert,llm_0000628,5,128974848.0,accept,True,"[""(1, 5)""]",128974848.0,386924544.0,257941172.22731805,3,2,
+all,WaferAgent-safe-state,3,nat_multi_021_terminal_bench_openssl-selfsigned-cert,llm_0000639,2,116391936.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_021_terminal_bench_openssl-selfsigned-cert,llm_0000642,2,116391936.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_022_terminal_bench_path-tracing,llm_0000648,2,83623936.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_022_terminal_bench_path-tracing,llm_0000653,2,81788928.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_023_terminal_bench_headless-terminal,llm_0000659,2,81002496.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_023_terminal_bench_headless-terminal,llm_0000664,2,71565312.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_024_terminal_bench_dna-insert,llm_0000670,2,103022592.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_024_terminal_bench_dna-insert,llm_0000675,2,101187584.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_025_terminal_bench_query-optimize,llm_0000681,3,64487424.0,accept,True,"[""(13, 9)""]",64487424.0,128974848.0,64486053.51105898,2,1,
+all,WaferAgent-safe-state,3,nat_multi_025_terminal_bench_query-optimize,llm_0000689,2,62652416.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_026_terminal_bench_bn-fit-modify,llm_0000695,2,118751232.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_026_terminal_bench_bn-fit-modify,llm_0000700,2,116916224.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_027_terminal_bench_break-filter-js-from-html,llm_0000706,2,66322432.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_027_terminal_bench_break-filter-js-from-html,llm_0000711,2,64225280.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_028_terminal_bench_build-pov-ray,llm_0000717,3,82051072.0,accept,True,"[""(9, 10)""]",82051072.0,164102144.0,82048853.32343408,2,1,
+all,WaferAgent-safe-state,3,nat_multi_028_terminal_bench_build-pov-ray,llm_0000725,2,69468160.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_029_terminal_bench_caffe-cifar-10,llm_0000731,2,71827456.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_029_terminal_bench_caffe-cifar-10,llm_0000736,2,69992448.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_030_terminal_bench_cancel-async-tasks,llm_0000742,2,66846720.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_030_terminal_bench_cancel-async-tasks,llm_0000747,2,65011712.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_031_terminal_bench_chess-best-move,llm_0000753,3,51118080.0,accept,True,"[""(6, 3)""]",51118080.0,102236160.0,51117218.85845095,2,1,
+all,WaferAgent-safe-state,3,nat_multi_031_terminal_bench_chess-best-move,llm_0000761,2,49283072.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_032_terminal_bench_circuit-fibsqrt,llm_0000767,5,112984064.0,accept,True,"[""(11, 1)""]",112984064.0,338952192.0,225963921.12254325,3,2,
+all,WaferAgent-safe-state,3,nat_multi_032_terminal_bench_circuit-fibsqrt,llm_0000778,2,109314048.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_032_terminal_bench_circuit-fibsqrt,llm_0000781,2,109314048.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_033_terminal_bench_cobol-modernization,llm_0000787,4,128712704.0,accept,True,"[""(5, 9)""]",128712704.0,386138112.0,257419948.30596223,3,1,
+all,WaferAgent-safe-state,3,nat_multi_033_terminal_bench_cobol-modernization,llm_0000795,2,117178368.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_033_terminal_bench_cobol-modernization,llm_0000798,2,117178368.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_034_terminal_bench_code-from-image,llm_0000804,5,51642368.0,accept,True,"[""(11, 9)""]",51642368.0,154927104.0,103283857.10342205,3,2,
+all,WaferAgent-safe-state,3,nat_multi_034_terminal_bench_code-from-image,llm_0000815,2,49807360.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_034_terminal_bench_code-from-image,llm_0000818,2,49807360.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_035_terminal_bench_compile-compcert,llm_0000824,5,63963136.0,accept,True,"[""(7, 11)""]",63963136.0,191889408.0,127924923.70484512,3,2,
+all,WaferAgent-safe-state,3,nat_multi_035_terminal_bench_compile-compcert,llm_0000835,2,51380224.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,nat_multi_035_terminal_bench_compile-compcert,llm_0000838,2,51380224.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,ctrl_fanout_000_d2_fix-git,llm_0000849,2,61603840.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,ctrl_fanout_000_d4_fix-git,llm_0000855,4,61603840.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,4,negative_saving
+all,WaferAgent-safe-state,3,ctrl_fanout_000_d8_fix-git,llm_0000863,8,61603840.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,8,negative_saving
+all,WaferAgent-safe-state,3,ctrl_fanout_001_d2_git-leak-recovery,llm_0000880,2,106692608.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,ctrl_fanout_001_d4_git-leak-recovery,llm_0000886,4,106692608.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,4,negative_saving
+all,WaferAgent-safe-state,3,ctrl_fanout_001_d8_git-leak-recovery,llm_0000894,8,106692608.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,8,negative_saving
+all,WaferAgent-safe-state,3,ctrl_fanout_002_d2_git-multibranch,llm_0000911,2,157810688.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,ctrl_fanout_002_d4_git-multibranch,llm_0000917,4,157810688.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,4,negative_saving
+all,WaferAgent-safe-state,3,ctrl_fanout_002_d8_git-multibranch,llm_0000925,8,157810688.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,8,negative_saving
+all,WaferAgent-safe-state,3,ctrl_fanout_003_d2_polyglot-c-py,llm_0000942,2,116654080.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,3,ctrl_fanout_003_d4_polyglot-c-py,llm_0000948,4,116654080.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,4,negative_saving
+all,WaferAgent-safe-state,3,ctrl_fanout_003_d8_polyglot-c-py,llm_0000956,8,116654080.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,8,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_000_terminal_bench_fix-git,llm_0000310,3,41156608.0,accept,True,"[""(7, 14)""]",41156608.0,82313216.0,41156049.78098507,2,1,
+all,WaferAgent-safe-state,4,nat_multi_000_terminal_bench_fix-git,llm_0000318,2,39321600.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_001_terminal_bench_git-leak-recovery,llm_0000324,2,74186752.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_001_terminal_bench_git-leak-recovery,llm_0000329,2,62652416.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_002_terminal_bench_git-multibranch,llm_0000335,4,109576192.0,accept,True,"[""(15, 1)""]",109576192.0,219152384.0,109572235.074398,2,2,
+all,WaferAgent-safe-state,4,nat_multi_002_terminal_bench_git-multibranch,llm_0000343,2,98828288.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_002_terminal_bench_git-multibranch,llm_0000346,2,98828288.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_003_terminal_bench_polyglot-c-py,llm_0000352,3,73138176.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,3,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_003_terminal_bench_polyglot-c-py,llm_0000360,2,68419584.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_004_terminal_bench_custom-memory-heap-crash,llm_0000366,3,106168320.0,accept,True,"[""(2, 6)""]",106168320.0,212336640.0,106164605.3716612,2,1,
+all,WaferAgent-safe-state,4,nat_multi_004_terminal_bench_custom-memory-heap-crash,llm_0000374,2,104333312.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_005_terminal_bench_log-summary-date-ranges,llm_0000380,3,132907008.0,accept,True,"[""(0, 1)""]",132907008.0,265814016.0,132901186.68312845,2,1,
+all,WaferAgent-safe-state,4,nat_multi_005_terminal_bench_log-summary-date-ranges,llm_0000388,2,131072000.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_006_terminal_bench_gcode-to-text,llm_0000394,4,47448064.0,accept,True,"[""(2, 8)""]",47448064.0,142344192.0,94895386.07078797,3,1,
+all,WaferAgent-safe-state,4,nat_multi_006_terminal_bench_gcode-to-text,llm_0000402,2,45613056.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_006_terminal_bench_gcode-to-text,llm_0000405,2,45613056.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_007_terminal_bench_financial-document-processor,llm_0000411,4,100925440.0,accept,True,"[""(4, 9)""]",100925440.0,302776320.0,201847523.18984595,3,1,
+all,WaferAgent-safe-state,4,nat_multi_007_terminal_bench_financial-document-processor,llm_0000419,2,99090432.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_007_terminal_bench_financial-document-processor,llm_0000422,2,99090432.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_008_terminal_bench_multi-source-data-merger,llm_0000428,4,167247872.0,accept,True,"[""(0, 4)""]",167247872.0,334495744.0,167238653.788279,2,2,
+all,WaferAgent-safe-state,4,nat_multi_008_terminal_bench_multi-source-data-merger,llm_0000436,2,159645696.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_008_terminal_bench_multi-source-data-merger,llm_0000439,2,159645696.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_009_terminal_bench_nginx-request-logging,llm_0000445,2,160169984.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_009_terminal_bench_nginx-request-logging,llm_0000450,2,148635648.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_010_terminal_bench_modernize-scientific-stack,llm_0000456,3,114032640.0,accept,True,"[""(3, 6)""]",114032640.0,228065280.0,114028354.67430323,2,1,
+all,WaferAgent-safe-state,4,nat_multi_010_terminal_bench_modernize-scientific-stack,llm_0000464,2,112197632.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_011_terminal_bench_merge-diff-arc-agi-task,llm_0000470,5,127664128.0,accept,True,"[""(11, 10)""]",127664128.0,382992384.0,255322884.89993304,3,2,
+all,WaferAgent-safe-state,4,nat_multi_011_terminal_bench_merge-diff-arc-agi-task,llm_0000481,2,125829120.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_011_terminal_bench_merge-diff-arc-agi-task,llm_0000484,2,125829120.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_012_terminal_bench_largest-eigenval,llm_0000490,4,82575360.0,accept,True,"[""(5, 8)""]",82575360.0,247726080.0,165148472.87915307,3,1,
+all,WaferAgent-safe-state,4,nat_multi_012_terminal_bench_largest-eigenval,llm_0000498,2,78118912.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_012_terminal_bench_largest-eigenval,llm_0000501,2,78118912.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_013_terminal_bench_hf-model-inference,llm_0000507,5,129236992.0,accept,True,"[""(11, 1)""]",129236992.0,387710976.0,258468479.73721617,3,2,
+all,WaferAgent-safe-state,4,nat_multi_013_terminal_bench_hf-model-inference,llm_0000518,2,118489088.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_013_terminal_bench_hf-model-inference,llm_0000521,2,118489088.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_014_terminal_bench_filter-js-from-html,llm_0000527,4,71565312.0,accept,True,"[""(6, 5)""]",71565312.0,143130624.0,71563624.16256386,2,2,
+all,WaferAgent-safe-state,4,nat_multi_014_terminal_bench_filter-js-from-html,llm_0000535,2,64225280.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_014_terminal_bench_filter-js-from-html,llm_0000538,2,64225280.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_015_terminal_bench_db-wal-recovery,llm_0000544,3,91750400.0,accept,True,"[""(8, 3)""]",91750400.0,183500800.0,91747625.7767322,2,1,
+all,WaferAgent-safe-state,4,nat_multi_015_terminal_bench_db-wal-recovery,llm_0000552,2,80216064.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_016_terminal_bench_build-cython-ext,llm_0000558,4,150470656.0,accept,True,"[""(8, 13)""]",150470656.0,451411968.0,300933850.4490989,3,1,
+all,WaferAgent-safe-state,4,nat_multi_016_terminal_bench_build-cython-ext,llm_0000566,2,137887744.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_016_terminal_bench_build-cython-ext,llm_0000569,2,137887744.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_017_terminal_bench_build-pmars,llm_0000575,3,69468160.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,3,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_017_terminal_bench_build-pmars,llm_0000583,2,67633152.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_018_terminal_bench_adaptive-rejection-sampler,llm_0000589,3,158597120.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,3,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_018_terminal_bench_adaptive-rejection-sampler,llm_0000597,2,156762112.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_019_terminal_bench_vulnerable-secret,llm_0000603,3,60293120.0,accept,True,"[""(2, 11)""]",60293120.0,120586240.0,60291921.98848271,2,1,
+all,WaferAgent-safe-state,4,nat_multi_019_terminal_bench_vulnerable-secret,llm_0000611,2,53739520.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_020_terminal_bench_video-processing,llm_0000617,2,121110528.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_020_terminal_bench_video-processing,llm_0000622,2,112984064.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_021_terminal_bench_openssl-selfsigned-cert,llm_0000628,5,128974848.0,accept,True,"[""(5, 14)""]",128974848.0,386924544.0,257944214.04423591,3,2,
+all,WaferAgent-safe-state,4,nat_multi_021_terminal_bench_openssl-selfsigned-cert,llm_0000639,2,116391936.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_021_terminal_bench_openssl-selfsigned-cert,llm_0000642,2,116391936.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_022_terminal_bench_path-tracing,llm_0000648,2,83623936.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_022_terminal_bench_path-tracing,llm_0000653,2,81788928.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_023_terminal_bench_headless-terminal,llm_0000659,2,81002496.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_023_terminal_bench_headless-terminal,llm_0000664,2,71565312.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_024_terminal_bench_dna-insert,llm_0000670,2,103022592.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_024_terminal_bench_dna-insert,llm_0000675,2,101187584.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_025_terminal_bench_query-optimize,llm_0000681,3,64487424.0,accept,True,"[""(12, 1)""]",64487424.0,128974848.0,64486053.51105898,2,1,
+all,WaferAgent-safe-state,4,nat_multi_025_terminal_bench_query-optimize,llm_0000689,2,62652416.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_026_terminal_bench_bn-fit-modify,llm_0000695,2,118751232.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_026_terminal_bench_bn-fit-modify,llm_0000700,2,116916224.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_027_terminal_bench_break-filter-js-from-html,llm_0000706,2,66322432.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_027_terminal_bench_break-filter-js-from-html,llm_0000711,2,64225280.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_028_terminal_bench_build-pov-ray,llm_0000717,3,82051072.0,accept,True,"[""(3, 7)""]",82051072.0,164102144.0,82048853.32343408,2,1,
+all,WaferAgent-safe-state,4,nat_multi_028_terminal_bench_build-pov-ray,llm_0000725,2,69468160.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_029_terminal_bench_caffe-cifar-10,llm_0000731,2,71827456.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_029_terminal_bench_caffe-cifar-10,llm_0000736,2,69992448.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_030_terminal_bench_cancel-async-tasks,llm_0000742,2,66846720.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_030_terminal_bench_cancel-async-tasks,llm_0000747,2,65011712.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_031_terminal_bench_chess-best-move,llm_0000753,3,51118080.0,accept,True,"[""(5, 0)""]",51118080.0,102236160.0,51117218.85845095,2,1,
+all,WaferAgent-safe-state,4,nat_multi_031_terminal_bench_chess-best-move,llm_0000761,2,49283072.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_032_terminal_bench_circuit-fibsqrt,llm_0000767,5,112984064.0,accept,True,"[""(15, 9)""]",112984064.0,338952192.0,225963921.12254325,3,2,
+all,WaferAgent-safe-state,4,nat_multi_032_terminal_bench_circuit-fibsqrt,llm_0000778,2,109314048.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_032_terminal_bench_circuit-fibsqrt,llm_0000781,2,109314048.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_033_terminal_bench_cobol-modernization,llm_0000787,4,128712704.0,accept,True,"[""(4, 8)""]",128712704.0,386138112.0,257419948.30596223,3,1,
+all,WaferAgent-safe-state,4,nat_multi_033_terminal_bench_cobol-modernization,llm_0000795,2,117178368.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_033_terminal_bench_cobol-modernization,llm_0000798,2,117178368.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_034_terminal_bench_code-from-image,llm_0000804,5,51642368.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,5,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_034_terminal_bench_code-from-image,llm_0000815,2,49807360.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_034_terminal_bench_code-from-image,llm_0000818,2,49807360.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_035_terminal_bench_compile-compcert,llm_0000824,5,63963136.0,accept,True,"[""(11, 7)""]",63963136.0,191889408.0,127924923.70484512,3,2,
+all,WaferAgent-safe-state,4,nat_multi_035_terminal_bench_compile-compcert,llm_0000835,2,51380224.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,nat_multi_035_terminal_bench_compile-compcert,llm_0000838,2,51380224.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,ctrl_fanout_000_d2_fix-git,llm_0000849,2,61603840.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,ctrl_fanout_000_d4_fix-git,llm_0000855,4,61603840.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,4,negative_saving
+all,WaferAgent-safe-state,4,ctrl_fanout_000_d8_fix-git,llm_0000863,8,61603840.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,8,negative_saving
+all,WaferAgent-safe-state,4,ctrl_fanout_001_d2_git-leak-recovery,llm_0000880,2,106692608.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,ctrl_fanout_001_d4_git-leak-recovery,llm_0000886,4,106692608.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,4,negative_saving
+all,WaferAgent-safe-state,4,ctrl_fanout_001_d8_git-leak-recovery,llm_0000894,8,106692608.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,8,negative_saving
+all,WaferAgent-safe-state,4,ctrl_fanout_002_d2_git-multibranch,llm_0000911,2,157810688.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,ctrl_fanout_002_d4_git-multibranch,llm_0000917,4,157810688.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,4,negative_saving
+all,WaferAgent-safe-state,4,ctrl_fanout_002_d8_git-multibranch,llm_0000925,8,157810688.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,8,negative_saving
+all,WaferAgent-safe-state,4,ctrl_fanout_003_d2_polyglot-c-py,llm_0000942,2,116654080.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,2,negative_saving
+all,WaferAgent-safe-state,4,ctrl_fanout_003_d4_polyglot-c-py,llm_0000948,4,116654080.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,4,negative_saving
+all,WaferAgent-safe-state,4,ctrl_fanout_003_d8_polyglot-c-py,llm_0000956,8,116654080.0,reject_negative_saving,False,[],0.0,0.0,0.0,0,8,negative_saving

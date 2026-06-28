@@ -1,0 +1,52 @@
+{
+  "Figure R4-1": {
+    "files": [
+      "/home/duzc/data/experiments/agent_trace_upload/experiments/round4_group_prefix_role_placement/figures_round4/fig_r4_1_workload_motivation.pdf",
+      "/home/duzc/data/experiments/agent_trace_upload/experiments/round4_group_prefix_role_placement/figures_round4/fig_r4_1_workload_motivation.svg",
+      "/home/duzc/data/experiments/agent_trace_upload/experiments/round4_group_prefix_role_placement/figures_round4/fig_r4_1_workload_motivation.png"
+    ],
+    "source_csv": "/home/duzc/data/experiments/agent_trace_upload/experiments/round4_group_prefix_role_placement/figures_round4/fig_r4_1_source.csv",
+    "supports": "Natural traces expose fan-out, shared prefix, tool gaps, and skewed role transitions.",
+    "cannot_support": "Does not prove wafer hardware speedup."
+  },
+  "Figure R4-2": {
+    "files": [
+      "/home/duzc/data/experiments/agent_trace_upload/experiments/round4_group_prefix_role_placement/figures_round4/fig_r4_2_why_naive_prefix_hurts.pdf",
+      "/home/duzc/data/experiments/agent_trace_upload/experiments/round4_group_prefix_role_placement/figures_round4/fig_r4_2_why_naive_prefix_hurts.svg",
+      "/home/duzc/data/experiments/agent_trace_upload/experiments/round4_group_prefix_role_placement/figures_round4/fig_r4_2_why_naive_prefix_hurts.png"
+    ],
+    "source_csv": "/home/duzc/data/experiments/agent_trace_upload/experiments/round4_group_prefix_role_placement/figures_round4/fig_r4_2_source.csv",
+    "supports": "Naive/round3 prefix control increases traffic; group admission exposes accept/reject behavior.",
+    "cannot_support": "Does not show prefix replication alone is always beneficial."
+  },
+  "Figure R4-3": {
+    "files": [
+      "/home/duzc/data/experiments/agent_trace_upload/experiments/round4_group_prefix_role_placement/figures_round4/fig_r4_3_group_prefix_admission.pdf",
+      "/home/duzc/data/experiments/agent_trace_upload/experiments/round4_group_prefix_role_placement/figures_round4/fig_r4_3_group_prefix_admission.svg",
+      "/home/duzc/data/experiments/agent_trace_upload/experiments/round4_group_prefix_role_placement/figures_round4/fig_r4_3_group_prefix_admission.png"
+    ],
+    "source_csv": "/home/duzc/data/experiments/agent_trace_upload/experiments/round4_group_prefix_role_placement/figures_round4/fig_r4_3_source.csv",
+    "supports": "Group-level accounting reports whether accepted groups have positive net traffic saving.",
+    "cannot_support": "No real prefix-cache hit counters are used."
+  },
+  "Figure R4-4": {
+    "files": [
+      "/home/duzc/data/experiments/agent_trace_upload/experiments/round4_group_prefix_role_placement/figures_round4/fig_r4_4_traffic_aware_role_placement.pdf",
+      "/home/duzc/data/experiments/agent_trace_upload/experiments/round4_group_prefix_role_placement/figures_round4/fig_r4_4_traffic_aware_role_placement.svg",
+      "/home/duzc/data/experiments/agent_trace_upload/experiments/round4_group_prefix_role_placement/figures_round4/fig_r4_4_traffic_aware_role_placement.png"
+    ],
+    "source_csv": "/home/duzc/data/experiments/agent_trace_upload/experiments/round4_group_prefix_role_placement/figures_round4/fig_r4_4_source.csv",
+    "supports": "Traffic-aware role placement is compared against current learned-role and shuffled/sweep controls.",
+    "cannot_support": "Heuristic placement is not an optimal solver proof."
+  },
+  "Figure R4-5": {
+    "files": [
+      "/home/duzc/data/experiments/agent_trace_upload/experiments/round4_group_prefix_role_placement/figures_round4/fig_r4_5_end_to_end.pdf",
+      "/home/duzc/data/experiments/agent_trace_upload/experiments/round4_group_prefix_role_placement/figures_round4/fig_r4_5_end_to_end.svg",
+      "/home/duzc/data/experiments/agent_trace_upload/experiments/round4_group_prefix_role_placement/figures_round4/fig_r4_5_end_to_end.png"
+    ],
+    "source_csv": "/home/duzc/data/experiments/agent_trace_upload/experiments/round4_group_prefix_role_placement/figures_round4/fig_r4_5_source.csv",
+    "supports": "End-to-end natural-only comparison of Session-local, round3 full-adaptive, and Round4 safe-state.",
+    "cannot_support": "Controlled fan-out is excluded from the main claim."
+  }
+}

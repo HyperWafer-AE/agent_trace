@@ -1,0 +1,55 @@
+model:
+  name: qwen3.6-27b-sglang-gpu1
+  endpoints:
+    - http://127.0.0.1:30004/v1
+  model_path: /data2/model_zoo/Qwen/Qwen3.6-27B
+  replay_only: true
+  model_calls_in_round4: 0
+
+input:
+  frozen_round3_dir: ../round3_adaptive_prefix
+  main_scope: natural
+  controlled_scope: sanity_only
+
+wafer:
+  grid_n: 16
+  region_sram_gb: 16
+  link_bandwidth_GBps: 512
+  prefill_tokens_per_ms: 900
+  decode_tokens_per_ms: 25
+  remote_stall_factor: 1.0
+  migration_cost_factor: 1.0
+  sram_pressure_penalty: 0.15
+  hotspot_penalty: 0.15
+  seeds: [0, 1, 2, 3, 4]
+
+prefix_group_admission:
+  min_fanout_for_replication: 2
+  max_replicas: 2
+  sram_threshold: 0.8
+  hotspot_threshold: 0.75
+  net_saving_threshold_bytes: 0
+  critical_path_weight: 1.5
+
+role_placement:
+  critical_path_weight: 1.5
+  radius_default: 2
+  radius_sweep: [1, 2, 4]
+  sram_threshold: 0.8
+  hotspot_threshold: 0.75
+  alpha_default: 1.0
+  beta_default: 0.20
+  gamma_default: 0.10
+  delta_default: 0.10
+  alpha_beta_sweep:
+    - {alpha: 1.0, beta: 0.0}
+    - {alpha: 1.0, beta: 0.1}
+    - {alpha: 1.0, beta: 0.2}
+    - {alpha: 1.0, beta: 0.5}
+    - {alpha: 0.5, beta: 0.5}
+    - {alpha: 2.0, beta: 0.2}
+
+figures:
+  dpi: 300
+  single_col_width: 3.45
+  double_col_width: 7.1

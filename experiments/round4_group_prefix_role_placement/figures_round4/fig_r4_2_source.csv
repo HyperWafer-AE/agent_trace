@@ -1,0 +1,6 @@
+policy,norm_latency,norm_traffic,norm_sram,norm_link,latency_ms,traffic_bytes,sram_pressure,max_link_utilization,seeds,panel,seed,prefix_candidates,accepted_groups,rejected_groups,accepted_replicas,copy_traffic,avoided_remote_read_traffic,net_traffic_saving,prefix_hit_children,prefix_miss_children,rejected_due_low_fanout,rejected_due_negative_saving,rejected_due_sram,rejected_due_hotspot
+Session-local,1.0,1.0,1.0,1.0,732.5823002285427,29686025420.8,0.1891143798828125,0.0011160340862789802,5.0,policy,,,,,,,,,,,,,,
+WaferAgent-full-old-round3,1.024341732137267,1.9780808030857484,0.8604624893091707,3.0484593231698303,750.4146223492089,58721357004.8,0.162725830078125,0.00340218451529248,5.0,policy,,,,,,,,,,,,,,
+WaferAgent-full-adaptive-round3,0.9953246503622042,1.5870003673509756,0.5563265503719602,1.9924176050371947,729.1572218365136,47111733248.0,0.1052093505859375,0.0022236059613238396,5.0,policy,,,,,,,,,,,,,,
+WaferAgent-safe-state,0.9330355724284551,0.31376541814431247,0.8628991915312496,1.1664681541170585,683.5253458446928,9314448179.2,0.1631866455078125,0.00130181822055356,5.0,policy,,,,,,,,,,,,,,
+WaferAgent-safe-state,,,,,,,,,,breakdown,2.0,86.0,23.4,62.6,23.4,2306028339.2,5674421452.8,3368283358.604422,57.2,160.8,0.0,62.6,0.0,0.0

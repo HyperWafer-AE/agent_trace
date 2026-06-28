@@ -1,0 +1,189 @@
+{
+  "round": "round4_group_prefix_role_placement",
+  "model": {
+    "name": "qwen3.6-27b-sglang-gpu1",
+    "endpoints": [
+      "http://127.0.0.1:30004/v1"
+    ],
+    "model_path": "/data2/model_zoo/Qwen/Qwen3.6-27B",
+    "replay_only": true,
+    "model_calls_in_round4": 0
+  },
+  "model_calls_in_round4": 0,
+  "natural_sessions": 56,
+  "natural_llm_calls": 544,
+  "natural_tool_calls": 298,
+  "natural_fanout_events": 86,
+  "natural_hot_state_tool_gaps": 298,
+  "policy_normalized": [
+    {
+      "policy": "Session-local",
+      "norm_latency": 1.0,
+      "norm_traffic": 1.0,
+      "norm_sram": 1.0,
+      "norm_link": 1.0,
+      "latency_ms": 732.5823002285427,
+      "traffic_bytes": 29686025420.8,
+      "sram_pressure": 0.1891143798828125,
+      "max_link_utilization": 0.0011160340862789802,
+      "seeds": 5
+    },
+    {
+      "policy": "Single-home",
+      "norm_latency": 1.0,
+      "norm_traffic": 1.0,
+      "norm_sram": 1.0,
+      "norm_link": 1.0,
+      "latency_ms": 732.5823002285427,
+      "traffic_bytes": 29686025420.8,
+      "sram_pressure": 0.1891143798828125,
+      "max_link_utilization": 0.0011160340862789802,
+      "seeds": 5
+    },
+    {
+      "policy": "Replicate-all",
+      "norm_latency": 0.998982459204066,
+      "norm_traffic": 0.9849527388841007,
+      "norm_sram": 1.1331794929722927,
+      "norm_link": 1.549124960323788,
+      "latency_ms": 731.8368678516811,
+      "traffic_bytes": 29239332044.8,
+      "sram_pressure": 0.214300537109375,
+      "max_link_utilization": 0.00172887625962692,
+      "seeds": 5
+    },
+    {
+      "policy": "WaferAgent-toolgap",
+      "norm_latency": 0.9659307696084795,
+      "norm_traffic": 1.0,
+      "norm_sram": 1.0,
+      "norm_link": 1.0353396947271742,
+      "latency_ms": 707.6237850613064,
+      "traffic_bytes": 29686025420.8,
+      "sram_pressure": 0.1891143798828125,
+      "max_link_utilization": 0.0011554743901932,
+      "seeds": 5
+    },
+    {
+      "policy": "WaferAgent-role-learned-current",
+      "norm_latency": 1.0434322121330843,
+      "norm_traffic": 1.5870003673509756,
+      "norm_sram": 0.5359776662524811,
+      "norm_link": 1.8998073895252616,
+      "latency_ms": 764.3999700970116,
+      "traffic_bytes": 47111733248.0,
+      "sram_pressure": 0.101361083984375,
+      "max_link_utilization": 0.00212024980407488,
+      "seeds": 5
+    },
+    {
+      "policy": "WaferAgent-role-shuffled-control",
+      "norm_latency": 1.0784174918787317,
+      "norm_traffic": 2.06386785255097,
+      "norm_sram": 0.6033339250270298,
+      "norm_link": 0.926195301872823,
+      "latency_ms": 790.0295668072171,
+      "traffic_bytes": 61268033536.0,
+      "sram_pressure": 0.11409912109375,
+      "max_link_utilization": 0.0010336655274415202,
+      "seeds": 5
+    },
+    {
+      "policy": "WaferAgent-toolgap-role",
+      "norm_latency": 0.9953246503622042,
+      "norm_traffic": 1.5870003673509756,
+      "norm_sram": 0.5359776662524811,
+      "norm_link": 1.9924176050371947,
+      "latency_ms": 729.1572218365136,
+      "traffic_bytes": 47111733248.0,
+      "sram_pressure": 0.101361083984375,
+      "max_link_utilization": 0.0022236059613238396,
+      "seeds": 5
+    },
+    {
+      "policy": "WaferAgent-full-old-round3",
+      "norm_latency": 1.024341732137267,
+      "norm_traffic": 1.9780808030857484,
+      "norm_sram": 0.8604624893091707,
+      "norm_link": 3.0484593231698303,
+      "latency_ms": 750.4146223492089,
+      "traffic_bytes": 58721357004.8,
+      "sram_pressure": 0.162725830078125,
+      "max_link_utilization": 0.00340218451529248,
+      "seeds": 5
+    },
+    {
+      "policy": "WaferAgent-full-adaptive-round3",
+      "norm_latency": 0.9953246503622042,
+      "norm_traffic": 1.5870003673509756,
+      "norm_sram": 0.5563265503719602,
+      "norm_link": 1.9924176050371947,
+      "latency_ms": 729.1572218365136,
+      "traffic_bytes": 47111733248.0,
+      "sram_pressure": 0.1052093505859375,
+      "max_link_utilization": 0.0022236059613238396,
+      "seeds": 5
+    },
+    {
+      "policy": "WaferAgent-safe-state",
+      "norm_latency": 0.9330355724284551,
+      "norm_traffic": 0.31376541814431247,
+      "norm_sram": 0.8628991915312496,
+      "norm_link": 1.1664681541170585,
+      "latency_ms": 683.5253458446928,
+      "traffic_bytes": 9314448179.2,
+      "sram_pressure": 0.1631866455078125,
+      "max_link_utilization": 0.00130181822055356,
+      "seeds": 5
+    }
+  ],
+  "safe_state": {
+    "norm_latency": 0.9330355724284551,
+    "norm_traffic": 0.31376541814431247,
+    "norm_sram": 0.8628991915312496,
+    "norm_link": 1.1664681541170585,
+    "latency_ms": 683.5253458446928,
+    "traffic_bytes": 9314448179.2,
+    "sram_pressure": 0.1631866455078125,
+    "max_link_utilization": 0.00130181822055356,
+    "seeds": 5.0
+  },
+  "round3_full_adaptive_control": {
+    "norm_latency": 0.9953246503622042,
+    "norm_traffic": 1.5870003673509756,
+    "norm_sram": 0.5563265503719602,
+    "norm_link": 1.9924176050371947,
+    "latency_ms": 729.1572218365136,
+    "traffic_bytes": 47111733248.0,
+    "sram_pressure": 0.1052093505859375,
+    "max_link_utilization": 0.0022236059613238396,
+    "seeds": 5.0
+  },
+  "role_learned_current": {
+    "norm_latency": 1.0434322121330843,
+    "norm_traffic": 1.5870003673509756,
+    "norm_sram": 0.5359776662524811,
+    "norm_link": 1.8998073895252616,
+    "latency_ms": 764.3999700970116,
+    "traffic_bytes": 47111733248.0,
+    "sram_pressure": 0.101361083984375,
+    "max_link_utilization": 0.00212024980407488,
+    "seeds": 5.0
+  },
+  "prefix_group_breakdown_safe_state": {
+    "seed": 2.0,
+    "prefix_candidates": 86.0,
+    "accepted_groups": 23.4,
+    "rejected_groups": 62.6,
+    "accepted_replicas": 23.4,
+    "copy_traffic": 2306028339.2,
+    "avoided_remote_read_traffic": 5674421452.8,
+    "net_traffic_saving": 3368283358.604422,
+    "prefix_hit_children": 57.2,
+    "prefix_miss_children": 160.8,
+    "rejected_due_low_fanout": 0.0,
+    "rejected_due_negative_saving": 62.6,
+    "rejected_due_sram": 0.0,
+    "rejected_due_hotspot": 0.0
+  }
+}
