@@ -1,0 +1,48 @@
+{
+  "coding_sessions": 20,
+  "fanout": {
+    "mean_degree": 3.0,
+    "median_shared_prefix_ratio": 0.8698183537087021,
+    "total_replication_waste_gb": 2.285371392
+  },
+  "fanout_events": 10,
+  "first_token_time_available": false,
+  "kv_config": {
+    "bytes_per_elem": 2,
+    "bytes_per_token": 262144,
+    "dtype": "bfloat16",
+    "head_dim": 256,
+    "layers": 64,
+    "model_dir": "/data2/model_zoo/Qwen/Qwen3.6-27B",
+    "notes": [],
+    "num_key_value_heads": 4,
+    "source": "config_json_text_config"
+  },
+  "kv_reuse_edges": 120,
+  "llm_calls": 130,
+  "llm_errors": 20,
+  "multi_role_sessions": 10,
+  "prompt_blocks": 920,
+  "quality_gate": {
+    "llm_calls_ge_100": true,
+    "min_sessions_or_llm_calls_met": true,
+    "sessions_ge_20": true
+  },
+  "raw_events": 330,
+  "role_transition_edges": 10,
+  "role_transitions": {
+    "top3_cumulative_mass": 0.4166666666666667,
+    "transition_entropy": 3.2516291673878226
+  },
+  "sessions": 30,
+  "timestamp": "2026-06-28T14:58:45+0800",
+  "tool_calls": 140,
+  "tool_gap": {
+    "coverable_fraction": 1.0,
+    "events_with_hot_state": 30,
+    "mean_hidden_migration_ratio": 1.0,
+    "median_gap_ms": 124.07612800598145,
+    "median_migration_ms": 3.116607666015625
+  },
+  "tool_gap_events": 140
+}

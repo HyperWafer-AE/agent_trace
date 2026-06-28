@@ -1,0 +1,65 @@
+{
+  "Figure 1": {
+    "core_values": {
+      "fanout_events": 10,
+      "median_shared_prefix_ratio": 0.8698183537087021,
+      "role_entropy": 3.2516291673878226,
+      "tool_gap_coverable_fraction": 1.0,
+      "tool_gap_hot_state_events": 30
+    },
+    "files": [
+      "/home/duzc/data/experiments/wafer_agent_traces/figures/fig1_workload_characterization.pdf",
+      "/home/duzc/data/experiments/wafer_agent_traces/figures/fig1_workload_characterization.svg",
+      "/home/duzc/data/experiments/wafer_agent_traces/figures/fig1_workload_characterization.png"
+    ],
+    "limitations": "Derived from real harness traces; migration time is an analytical mesh estimate.",
+    "source_csv": "/home/duzc/data/experiments/wafer_agent_traces/figures/fig1_source.csv"
+  },
+  "Figure 2": {
+    "core_values": {
+      "full_norm_hop_traffic": 0.4604786152748572,
+      "full_norm_latency": 0.8099509071168889,
+      "full_norm_max_link_util": 0.6082235930936677,
+      "full_norm_sram_pressure": 0.8163370035831731,
+      "random_seeds": 5
+    },
+    "files": [
+      "/home/duzc/data/experiments/wafer_agent_traces/figures/fig2_wafer_policy_comparison.pdf",
+      "/home/duzc/data/experiments/wafer_agent_traces/figures/fig2_wafer_policy_comparison.svg",
+      "/home/duzc/data/experiments/wafer_agent_traces/figures/fig2_wafer_policy_comparison.png"
+    ],
+    "limitations": "Simplified analytical replay; compares relative policy effects, not real wafer kernel runtime.",
+    "source_csv": "/home/duzc/data/experiments/wafer_agent_traces/figures/fig2_source.csv"
+  },
+  "Figure 3": {
+    "core_values": {
+      "baseline_norm_latency": 1.0,
+      "full_norm_latency": 0.8099509071168889,
+      "full_norm_traffic": 0.4604786152748572
+    },
+    "files": [
+      "/home/duzc/data/experiments/wafer_agent_traces/figures/fig3_ablation.pdf",
+      "/home/duzc/data/experiments/wafer_agent_traces/figures/fig3_ablation.svg",
+      "/home/duzc/data/experiments/wafer_agent_traces/figures/fig3_ablation.png"
+    ],
+    "limitations": "Ablations are replay policies over the same real trace, not separately rerun workloads.",
+    "source_csv": "/home/duzc/data/experiments/wafer_agent_traces/figures/fig3_source.csv"
+  },
+  "Figure 4": {
+    "core_values": {
+      "note": "Trace-derived sweep; not used as main result.",
+      "sweep_axes": [
+        "shared_prefix_scale",
+        "toolgap_scale",
+        "role_prediction_accuracy"
+      ]
+    },
+    "files": [
+      "/home/duzc/data/experiments/wafer_agent_traces/figures/fig4_sensitivity.pdf",
+      "/home/duzc/data/experiments/wafer_agent_traces/figures/fig4_sensitivity.svg",
+      "/home/duzc/data/experiments/wafer_agent_traces/figures/fig4_sensitivity.png"
+    ],
+    "limitations": "Sensitivity scales trace-derived bytes/gaps/accuracy for sanity; it is intentionally not claimed as a real workload result.",
+    "source_csv": "/home/duzc/data/experiments/wafer_agent_traces/figures/fig4_source.csv"
+  }
+}

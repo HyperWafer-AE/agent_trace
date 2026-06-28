@@ -1,0 +1,302 @@
+[
+  {
+    "base_docker_image": "alexgshaw/fix-git:20251031",
+    "category": "software-engineering",
+    "difficulty": "easy",
+    "docker_image": "alexgshaw/fix-git:20251031",
+    "has_local_image": true,
+    "path": "/data2/lx/code/terminal-bench/fix-git",
+    "source": "local_terminal_bench",
+    "task_id": "fix-git"
+  },
+  {
+    "base_docker_image": "alexgshaw/git-leak-recovery:20251031",
+    "category": "software-engineering",
+    "difficulty": "medium",
+    "docker_image": "alexgshaw/git-leak-recovery:20251031",
+    "has_local_image": true,
+    "path": "/data2/lx/code/terminal-bench/git-leak-recovery",
+    "source": "local_terminal_bench",
+    "task_id": "git-leak-recovery"
+  },
+  {
+    "base_docker_image": "alexgshaw/git-multibranch:20251031",
+    "category": "system-administration",
+    "difficulty": "medium",
+    "docker_image": "alexgshaw/git-multibranch:20251031",
+    "has_local_image": true,
+    "path": "/data2/lx/code/terminal-bench/git-multibranch",
+    "source": "local_terminal_bench",
+    "task_id": "git-multibranch"
+  },
+  {
+    "base_docker_image": "alexgshaw/polyglot-c-py:20251031",
+    "category": "software-engineering",
+    "difficulty": "medium",
+    "docker_image": "alexgshaw/polyglot-c-py:20251031",
+    "has_local_image": false,
+    "path": "/data2/lx/code/terminal-bench/polyglot-c-py",
+    "source": "local_terminal_bench",
+    "task_id": "polyglot-c-py"
+  },
+  {
+    "base_docker_image": "alexgshaw/custom-memory-heap-crash:20251031",
+    "category": "debugging",
+    "difficulty": "medium",
+    "docker_image": "alexgshaw/custom-memory-heap-crash:20251031",
+    "has_local_image": true,
+    "path": "/data2/lx/code/terminal-bench/custom-memory-heap-crash",
+    "source": "local_terminal_bench",
+    "task_id": "custom-memory-heap-crash"
+  },
+  {
+    "base_docker_image": "alexgshaw/log-summary-date-ranges:20251031",
+    "category": "data-processing",
+    "difficulty": "medium",
+    "docker_image": "alexgshaw/log-summary-date-ranges:20251031-with-agent-tools-20260626095312",
+    "has_local_image": true,
+    "path": "/data2/lx/code/terminal-bench/log-summary-date-ranges",
+    "source": "local_terminal_bench",
+    "task_id": "log-summary-date-ranges"
+  },
+  {
+    "base_docker_image": "alexgshaw/gcode-to-text:20251031",
+    "category": "file-operations",
+    "difficulty": "medium",
+    "docker_image": "alexgshaw/gcode-to-text:20251031-with-agent-tools-20260626114703",
+    "has_local_image": true,
+    "path": "/data2/lx/code/terminal-bench/gcode-to-text",
+    "source": "local_terminal_bench",
+    "task_id": "gcode-to-text"
+  },
+  {
+    "base_docker_image": "alexgshaw/financial-document-processor:20251031",
+    "category": "data-processing",
+    "difficulty": "medium",
+    "docker_image": "alexgshaw/financial-document-processor:20251031",
+    "has_local_image": true,
+    "path": "/data2/lx/code/terminal-bench/financial-document-processor",
+    "source": "local_terminal_bench",
+    "task_id": "financial-document-processor"
+  },
+  {
+    "base_docker_image": "alexgshaw/multi-source-data-merger:20251031",
+    "category": "data-processing",
+    "difficulty": "medium",
+    "docker_image": "alexgshaw/multi-source-data-merger:20251031-with-agent-tools-20260626115328",
+    "has_local_image": true,
+    "path": "/data2/lx/code/terminal-bench/multi-source-data-merger",
+    "source": "local_terminal_bench",
+    "task_id": "multi-source-data-merger"
+  },
+  {
+    "base_docker_image": "alexgshaw/nginx-request-logging:20251031",
+    "category": "system-administration",
+    "difficulty": "medium",
+    "docker_image": "alexgshaw/nginx-request-logging:20251031-with-agent-tools-20260626115423",
+    "has_local_image": true,
+    "path": "/data2/lx/code/terminal-bench/nginx-request-logging",
+    "source": "local_terminal_bench",
+    "task_id": "nginx-request-logging"
+  },
+  {
+    "base_docker_image": "alexgshaw/modernize-scientific-stack:20251031",
+    "category": "scientific-computing",
+    "difficulty": "medium",
+    "docker_image": "alexgshaw/modernize-scientific-stack:20251031-with-agent-tools-20260626114929",
+    "has_local_image": true,
+    "path": "/data2/lx/code/terminal-bench/modernize-scientific-stack",
+    "source": "local_terminal_bench",
+    "task_id": "modernize-scientific-stack"
+  },
+  {
+    "base_docker_image": "alexgshaw/merge-diff-arc-agi-task:20251031",
+    "category": "debugging",
+    "difficulty": "medium",
+    "docker_image": "alexgshaw/merge-diff-arc-agi-task:20251031-with-agent-tools-20260626114909",
+    "has_local_image": true,
+    "path": "/data2/lx/code/terminal-bench/merge-diff-arc-agi-task",
+    "source": "local_terminal_bench",
+    "task_id": "merge-diff-arc-agi-task"
+  },
+  {
+    "base_docker_image": "alexgshaw/largest-eigenval:20251031",
+    "category": "mathematics",
+    "difficulty": "medium",
+    "docker_image": "alexgshaw/largest-eigenval:20251031-with-agent-tools-20260626114833",
+    "has_local_image": true,
+    "path": "/data2/lx/code/terminal-bench/largest-eigenval",
+    "source": "local_terminal_bench",
+    "task_id": "largest-eigenval"
+  },
+  {
+    "base_docker_image": "alexgshaw/hf-model-inference:20251031",
+    "category": "data-science",
+    "difficulty": "medium",
+    "docker_image": "alexgshaw/hf-model-inference:20251031",
+    "has_local_image": true,
+    "path": "/data2/lx/code/terminal-bench/hf-model-inference",
+    "source": "local_terminal_bench",
+    "task_id": "hf-model-inference"
+  },
+  {
+    "base_docker_image": "alexgshaw/filter-js-from-html:20251031",
+    "category": "security",
+    "difficulty": "medium",
+    "docker_image": "alexgshaw/filter-js-from-html:20251031",
+    "has_local_image": true,
+    "path": "/data2/lx/code/terminal-bench/filter-js-from-html",
+    "source": "local_terminal_bench",
+    "task_id": "filter-js-from-html"
+  },
+  {
+    "base_docker_image": "alexgshaw/db-wal-recovery:20251031",
+    "category": "file-operations",
+    "difficulty": "medium",
+    "docker_image": "alexgshaw/db-wal-recovery:20251031",
+    "has_local_image": true,
+    "path": "/data2/lx/code/terminal-bench/db-wal-recovery",
+    "source": "local_terminal_bench",
+    "task_id": "db-wal-recovery"
+  },
+  {
+    "base_docker_image": "alexgshaw/build-cython-ext:20251031",
+    "category": "debugging",
+    "difficulty": "medium",
+    "docker_image": "alexgshaw/build-cython-ext:20251031",
+    "has_local_image": true,
+    "path": "/data2/lx/code/terminal-bench/build-cython-ext",
+    "source": "local_terminal_bench",
+    "task_id": "build-cython-ext"
+  },
+  {
+    "base_docker_image": "alexgshaw/build-pmars:20251031",
+    "category": "software-engineering",
+    "difficulty": "medium",
+    "docker_image": "alexgshaw/build-pmars:20251031",
+    "has_local_image": true,
+    "path": "/data2/lx/code/terminal-bench/build-pmars",
+    "source": "local_terminal_bench",
+    "task_id": "build-pmars"
+  },
+  {
+    "base_docker_image": "alexgshaw/adaptive-rejection-sampler:20251031",
+    "category": "scientific-computing",
+    "difficulty": "medium",
+    "docker_image": "alexgshaw/adaptive-rejection-sampler:20251031",
+    "has_local_image": true,
+    "path": "/data2/lx/code/terminal-bench/adaptive-rejection-sampler",
+    "source": "local_terminal_bench",
+    "task_id": "adaptive-rejection-sampler"
+  },
+  {
+    "base_docker_image": "alexgshaw/vulnerable-secret:20251031",
+    "category": "security",
+    "difficulty": "medium",
+    "docker_image": "alexgshaw/vulnerable-secret:20251031",
+    "has_local_image": true,
+    "path": "/data2/lx/code/terminal-bench/vulnerable-secret",
+    "source": "local_terminal_bench",
+    "task_id": "vulnerable-secret"
+  },
+  {
+    "base_docker_image": "alexgshaw/video-processing:20251031",
+    "category": "video-processing",
+    "difficulty": "hard",
+    "docker_image": "alexgshaw/video-processing:20251031",
+    "has_local_image": true,
+    "path": "/data2/lx/code/terminal-bench/video-processing",
+    "source": "local_terminal_bench",
+    "task_id": "video-processing"
+  },
+  {
+    "base_docker_image": "alexgshaw/openssl-selfsigned-cert:20251031",
+    "category": "security",
+    "difficulty": "medium",
+    "docker_image": "alexgshaw/openssl-selfsigned-cert:20251031-with-agent-tools-20260626095312",
+    "has_local_image": true,
+    "path": "/data2/lx/code/terminal-bench/openssl-selfsigned-cert",
+    "source": "local_terminal_bench",
+    "task_id": "openssl-selfsigned-cert"
+  },
+  {
+    "base_docker_image": "alexgshaw/path-tracing:20251031",
+    "category": "software-engineering",
+    "difficulty": "hard",
+    "docker_image": "alexgshaw/path-tracing:20251031",
+    "has_local_image": true,
+    "path": "/data2/lx/code/terminal-bench/path-tracing",
+    "source": "local_terminal_bench",
+    "task_id": "path-tracing"
+  },
+  {
+    "base_docker_image": "alexgshaw/headless-terminal:20251031",
+    "category": "software-engineering",
+    "difficulty": "medium",
+    "docker_image": "alexgshaw/headless-terminal:20251031",
+    "has_local_image": true,
+    "path": "/data2/lx/code/terminal-bench/headless-terminal",
+    "source": "local_terminal_bench",
+    "task_id": "headless-terminal"
+  },
+  {
+    "base_docker_image": "alexgshaw/dna-insert:20251031",
+    "category": "scientific-computing",
+    "difficulty": "medium",
+    "docker_image": "alexgshaw/dna-insert:20251031",
+    "has_local_image": true,
+    "path": "/data2/lx/code/terminal-bench/dna-insert",
+    "source": "local_terminal_bench",
+    "task_id": "dna-insert"
+  },
+  {
+    "base_docker_image": "alexgshaw/write-compressor:20251031",
+    "category": "software-engineering",
+    "difficulty": "hard",
+    "docker_image": "alexgshaw/write-compressor:20251031",
+    "has_local_image": true,
+    "path": "/data2/lx/code/terminal-bench/write-compressor",
+    "source": "local_terminal_bench",
+    "task_id": "write-compressor"
+  },
+  {
+    "base_docker_image": "alexgshaw/query-optimize:20251031",
+    "category": "data-science",
+    "difficulty": "medium",
+    "docker_image": "alexgshaw/query-optimize:20251031",
+    "has_local_image": true,
+    "path": "/data2/lx/code/terminal-bench/query-optimize",
+    "source": "local_terminal_bench",
+    "task_id": "query-optimize"
+  },
+  {
+    "base_docker_image": "alexgshaw/sqlite-db-truncate:20251031",
+    "category": "debugging",
+    "difficulty": "medium",
+    "docker_image": "alexgshaw/sqlite-db-truncate:20251031",
+    "has_local_image": true,
+    "path": "/data2/lx/code/terminal-bench/sqlite-db-truncate",
+    "source": "local_terminal_bench",
+    "task_id": "sqlite-db-truncate"
+  },
+  {
+    "base_docker_image": "alexgshaw/count-dataset-tokens:20251031",
+    "category": "model-training",
+    "difficulty": "medium",
+    "docker_image": "alexgshaw/count-dataset-tokens:20251031",
+    "has_local_image": true,
+    "path": "/data2/lx/code/terminal-bench/count-dataset-tokens",
+    "source": "local_terminal_bench",
+    "task_id": "count-dataset-tokens"
+  },
+  {
+    "base_docker_image": "alexgshaw/break-filter-js-from-html:20251031",
+    "category": "security",
+    "difficulty": "medium",
+    "docker_image": "alexgshaw/break-filter-js-from-html:20251031",
+    "has_local_image": true,
+    "path": "/data2/lx/code/terminal-bench/break-filter-js-from-html",
+    "source": "local_terminal_bench",
+    "task_id": "break-filter-js-from-html"
+  }
+]
