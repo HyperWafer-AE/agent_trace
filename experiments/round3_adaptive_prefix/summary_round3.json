@@ -1,0 +1,204 @@
+{
+  "round": "round3_adaptive_prefix",
+  "model": {
+    "name": "qwen3.6-27b-sglang-gpu1",
+    "endpoints": [
+      "http://127.0.0.1:30004/v1"
+    ],
+    "model_path": "/data2/model_zoo/Qwen/Qwen3.6-27B",
+    "replay_only": true,
+    "model_calls_in_round3": 0
+  },
+  "model_calls_in_round3": 0,
+  "input_trace": "round2 frozen CSV copies",
+  "natural_sessions": 56,
+  "controlled_sessions": 16,
+  "natural_llm_calls": 544,
+  "natural_tool_calls": 298,
+  "natural_fanout_events": 86,
+  "natural_hot_state_tool_gaps": 298,
+  "main_default": {
+    "grid": 16,
+    "region_sram_gb": 16,
+    "link_bandwidth_GBps": 512,
+    "role_prediction_accuracy": 0.75,
+    "admission_mode": "balanced"
+  },
+  "natural_policy_core": {
+    "full_old": {
+      "policy": "WaferAgent-full-old",
+      "norm_latency_mean": 1.024228831636724,
+      "norm_latency_std": 0.003616470335032867,
+      "norm_traffic_mean": 1.9780808030857484,
+      "norm_link_mean": 1.8383054215401136,
+      "norm_sram_mean": 0.8604624893091707,
+      "latency_p95": 753.204987568325,
+      "traffic_mean": 58721357004.8,
+      "link_mean": 0.00340218451529248,
+      "sram_mean": 0.162725830078125,
+      "seeds": 5
+    },
+    "full_adaptive": {
+      "policy": "WaferAgent-full-adaptive",
+      "norm_latency_mean": 0.9952149480551487,
+      "norm_latency_std": 0.002259310866660611,
+      "norm_traffic_mean": 1.5870003673509756,
+      "norm_link_mean": 1.201483010605943,
+      "norm_sram_mean": 0.5563265503719602,
+      "latency_p95": 730.78406147427,
+      "traffic_mean": 47111733248.0,
+      "link_mean": 0.0022236059613238396,
+      "sram_mean": 0.1052093505859375,
+      "seeds": 5
+    },
+    "toolgap_role": {
+      "policy": "WaferAgent-toolgap-role",
+      "norm_latency_mean": 0.9952149480551487,
+      "norm_latency_std": 0.002259310866660611,
+      "norm_traffic_mean": 1.5870003673509756,
+      "norm_link_mean": 1.201483010605943,
+      "norm_sram_mean": 0.5359776662524811,
+      "latency_p95": 730.78406147427,
+      "traffic_mean": 47111733248.0,
+      "link_mean": 0.0022236059613238396,
+      "sram_mean": 0.101361083984375,
+      "seeds": 5
+    }
+  },
+  "all_scope_full_old": {
+    "policy": "WaferAgent-full-old",
+    "norm_latency_mean": 1.0521606345064693,
+    "norm_latency_std": 0.005838745738862744,
+    "norm_traffic_mean": 2.118441438478387,
+    "norm_link_mean": 1.3615358522581942,
+    "norm_sram_mean": 0.8441189808360907,
+    "latency_p95": 950.9840612581006,
+    "traffic_mean": 79358171545.6,
+    "link_mean": 0.00335146194791218,
+    "sram_mean": 0.153375244140625,
+    "seeds": 5
+  },
+  "admission_modes": [
+    {
+      "admission_mode": "conservative",
+      "norm_latency": 0.9952149480551487,
+      "norm_traffic": 1.5870003673509756,
+      "sram_pressure": 0.101361083984375,
+      "accepted_replicas": 0.0,
+      "no_copy_edges": 218.0
+    },
+    {
+      "admission_mode": "balanced",
+      "norm_latency": 0.9952149480551487,
+      "norm_traffic": 1.5870003673509756,
+      "sram_pressure": 0.1052093505859375,
+      "accepted_replicas": 71.0,
+      "no_copy_edges": 147.0
+    },
+    {
+      "admission_mode": "aggressive",
+      "norm_latency": 1.024228831636724,
+      "norm_traffic": 1.9780808030857484,
+      "sram_pressure": 0.128875732421875,
+      "accepted_replicas": 205.2,
+      "no_copy_edges": 83.8
+    }
+  ],
+  "admission_stats_balanced_full_adaptive": {
+    "prefix_candidates": 218.0,
+    "accepted_edges": 71.0,
+    "accepted_replicas": 71.0,
+    "no_copy_edges": 147.0,
+    "one_replica_edges": 71.0,
+    "two_replica_edges": 0.0,
+    "four_replica_edges": 0.0,
+    "rejected_due_sram": 0.0,
+    "rejected_due_hotspot": 0.0,
+    "rejected_due_low_fanout_reuse": 147.0,
+    "rejected_due_cost": 0.0
+  },
+  "adaptive_ablation": [
+    {
+      "step": "Baseline",
+      "ablation_path": "adaptive",
+      "norm_latency": 1.0,
+      "norm_traffic": 1.0,
+      "sram_pressure": 0.1891143798828125,
+      "max_link_utilization": 0.0018507177726986
+    },
+    {
+      "step": "+adaptive-prefix",
+      "ablation_path": "adaptive",
+      "norm_latency": 1.0,
+      "norm_traffic": 1.0,
+      "sram_pressure": 0.1891143798828125,
+      "max_link_utilization": 0.0018507177726986
+    },
+    {
+      "step": "+tool-gap",
+      "ablation_path": "adaptive",
+      "norm_latency": 0.9865316485057462,
+      "norm_traffic": 1.0,
+      "sram_pressure": 0.1891143798828125,
+      "max_link_utilization": 0.00187596434221926
+    },
+    {
+      "step": "+learned-role",
+      "ablation_path": "adaptive",
+      "norm_latency": 0.9952149480551487,
+      "norm_traffic": 1.5870003673509756,
+      "sram_pressure": 0.1052093505859375,
+      "max_link_utilization": 0.0022236059613238396
+    },
+    {
+      "step": "Full-adaptive",
+      "ablation_path": "adaptive",
+      "norm_latency": 0.9952149480551487,
+      "norm_traffic": 1.5870003673509756,
+      "sram_pressure": 0.1052093505859375,
+      "max_link_utilization": 0.0022236059613238396
+    }
+  ],
+  "old_prefix_ablation": [
+    {
+      "step": "Baseline",
+      "ablation_path": "old_prefix",
+      "norm_latency": 1.0,
+      "norm_traffic": 1.0,
+      "sram_pressure": 0.1891143798828125,
+      "max_link_utilization": 0.0018507177726986
+    },
+    {
+      "step": "+old-prefix",
+      "ablation_path": "old_prefix",
+      "norm_latency": 1.0013015115322736,
+      "norm_traffic": 1.0170058776156097,
+      "sram_pressure": 0.2870758056640625,
+      "max_link_utilization": 0.0021680587701912598
+    },
+    {
+      "step": "+tool-gap",
+      "ablation_path": "old_prefix",
+      "norm_latency": 0.9878331600380199,
+      "norm_traffic": 1.0170058776156097,
+      "sram_pressure": 0.2870758056640625,
+      "max_link_utilization": 0.00219762514914462
+    },
+    {
+      "step": "+learned-role",
+      "ablation_path": "old_prefix",
+      "norm_latency": 1.024228831636724,
+      "norm_traffic": 1.9780808030857484,
+      "sram_pressure": 0.162725830078125,
+      "max_link_utilization": 0.00340218451529248
+    },
+    {
+      "step": "Full-old",
+      "ablation_path": "old_prefix",
+      "norm_latency": 1.024228831636724,
+      "norm_traffic": 1.9780808030857484,
+      "sram_pressure": 0.162725830078125,
+      "max_link_utilization": 0.00340218451529248
+    }
+  ]
+}

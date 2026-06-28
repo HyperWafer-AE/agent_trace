@@ -1,0 +1,55 @@
+{
+  "timestamp": "2026-06-28T17:15:23+0800",
+  "sessions": 72,
+  "natural_sessions": 56,
+  "controlled_sessions": 16,
+  "llm_calls": 652,
+  "tool_calls": 314,
+  "llm_errors": 0,
+  "failed_sessions": 14,
+  "fanout_events": 98,
+  "natural_fanout_events": 86,
+  "controlled_fanout_events": 12,
+  "hot_state_tool_gaps": 314,
+  "hot_state_tool_types": [
+    "build",
+    "docker",
+    "file_read",
+    "patch",
+    "search",
+    "shell",
+    "test"
+  ],
+  "role_entropy": 4.79305748999859,
+  "kv_config": {
+    "model_path": "/data2/model_zoo/Qwen/Qwen3.6-27B",
+    "source": "config_json_text_config",
+    "layers": 64,
+    "num_key_value_heads": 4,
+    "head_dim": 256,
+    "dtype": "bfloat16",
+    "bytes_per_elem": 2,
+    "notes": [],
+    "bytes_per_token": 262144
+  },
+  "quality_gate": {
+    "natural_sessions_ge_50_or_llm_ge_300": true,
+    "fanout_events_ge_30": true,
+    "hot_state_tool_gaps_ge_50": true,
+    "hot_state_tool_types_ge_3": true
+  },
+  "supplemental_swe_agent_sglang27b": {
+    "benchmark": "SWE-bench Lite",
+    "instance": "django__django-13933",
+    "model": "qwen3.6-27b-sglang-gpu1",
+    "endpoint": "http://127.0.0.1:30004/v1",
+    "trajectory": "swe_agent_vllm/trajectories/swebench_lite_test_django_13933_qwen_sglang27b.traj.json",
+    "trace": "swe_agent_vllm/swebench_lite_test_django_13933_sglang27b_trace.jsonl",
+    "exit_status": "RepeatedFormatError",
+    "llm_calls": 11,
+    "tool_calls": 11,
+    "failed_tool_calls": 1,
+    "prompt_tokens": 68298,
+    "completion_tokens": 1796
+  }
+}

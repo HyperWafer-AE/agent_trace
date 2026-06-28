@@ -1,0 +1,329 @@
+{
+  "Figure R3-1": {
+    "files": [
+      "/home/duzc/data/experiments/agent_trace_upload/experiments/round3_adaptive_prefix/figures_round3/fig_r3_1_negative_motivation.pdf",
+      "/home/duzc/data/experiments/agent_trace_upload/experiments/round3_adaptive_prefix/figures_round3/fig_r3_1_negative_motivation.svg",
+      "/home/duzc/data/experiments/agent_trace_upload/experiments/round3_adaptive_prefix/figures_round3/fig_r3_1_negative_motivation.png"
+    ],
+    "source_csv": "/home/duzc/data/experiments/agent_trace_upload/experiments/round3_adaptive_prefix/figures_round3/fig_r3_1_source.csv",
+    "core_values": {
+      "old_prefix_norm_latency": 1.0013015115322736,
+      "adaptive_prefix_norm_latency": 1.0
+    },
+    "limitations": "Shows natural-only analytical replay; old-prefix is kept as a negative control."
+  },
+  "Figure R3-2": {
+    "files": [
+      "/home/duzc/data/experiments/agent_trace_upload/experiments/round3_adaptive_prefix/figures_round3/fig_r3_2_natural_policy_comparison.pdf",
+      "/home/duzc/data/experiments/agent_trace_upload/experiments/round3_adaptive_prefix/figures_round3/fig_r3_2_natural_policy_comparison.svg",
+      "/home/duzc/data/experiments/agent_trace_upload/experiments/round3_adaptive_prefix/figures_round3/fig_r3_2_natural_policy_comparison.png"
+    ],
+    "source_csv": "/home/duzc/data/experiments/agent_trace_upload/experiments/round3_adaptive_prefix/figures_round3/fig_r3_2_source.csv",
+    "core_values": [
+      {
+        "policy": "Session-local",
+        "norm_latency_mean": 1.0,
+        "norm_latency_std": 0.0020781985921742283,
+        "norm_traffic_mean": 1.0,
+        "norm_link_mean": 1.0,
+        "norm_sram_mean": 1.0,
+        "latency_p95": 734.5136433071557,
+        "traffic_mean": 29686025420.8,
+        "link_mean": 0.0018507177726986,
+        "sram_mean": 0.1891143798828125,
+        "seeds": 5
+      },
+      {
+        "policy": "Single-home",
+        "norm_latency_mean": 1.0227043661767128,
+        "norm_latency_std": 0.004368691764714264,
+        "norm_traffic_mean": 1.3043396866213601,
+        "norm_link_mean": 1.9405654313085081,
+        "norm_sram_mean": 1.0,
+        "latency_p95": 753.8762789196435,
+        "traffic_mean": 38720661094.4,
+        "link_mean": 0.00359143893280718,
+        "sram_mean": 0.1891143798828125,
+        "seeds": 5
+      },
+      {
+        "policy": "Replicate-all",
+        "norm_latency_mean": 1.0019523909556085,
+        "norm_latency_std": 0.0032532844530153253,
+        "norm_traffic_mean": 1.0248738997131837,
+        "norm_link_mean": 1.424816856853711,
+        "norm_sram_mean": 2.2018428569123274,
+        "latency_p95": 737.335541767544,
+        "traffic_mean": 30424432640.0,
+        "link_mean": 0.00263693387981972,
+        "sram_mean": 0.416400146484375,
+        "seeds": 5
+      },
+      {
+        "policy": "WaferAgent-toolgap",
+        "norm_latency_mean": 0.9865316485057462,
+        "norm_latency_std": 0.0021302958228269554,
+        "norm_traffic_mean": 1.0,
+        "norm_link_mean": 1.0136415016341724,
+        "norm_sram_mean": 1.0,
+        "latency_p95": 724.879668278164,
+        "traffic_mean": 29686025420.8,
+        "link_mean": 0.00187596434221926,
+        "sram_mean": 0.1891143798828125,
+        "seeds": 5
+      },
+      {
+        "policy": "WaferAgent-role-learned",
+        "norm_latency_mean": 1.0433172075254065,
+        "norm_latency_std": 0.002426222340436893,
+        "norm_traffic_mean": 1.5870003673509756,
+        "norm_link_mean": 1.1456364851261278,
+        "norm_sram_mean": 0.5359776662524811,
+        "latency_p95": 766.9867783016625,
+        "traffic_mean": 47111733248.0,
+        "link_mean": 0.00212024980407488,
+        "sram_mean": 0.101361083984375,
+        "seeds": 5
+      },
+      {
+        "policy": "WaferAgent-toolgap-role",
+        "norm_latency_mean": 0.9952149480551487,
+        "norm_latency_std": 0.002259310866660611,
+        "norm_traffic_mean": 1.5870003673509756,
+        "norm_link_mean": 1.201483010605943,
+        "norm_sram_mean": 0.5359776662524811,
+        "latency_p95": 730.78406147427,
+        "traffic_mean": 47111733248.0,
+        "link_mean": 0.0022236059613238396,
+        "sram_mean": 0.101361083984375,
+        "seeds": 5
+      },
+      {
+        "policy": "WaferAgent-full-old",
+        "norm_latency_mean": 1.024228831636724,
+        "norm_latency_std": 0.003616470335032867,
+        "norm_traffic_mean": 1.9780808030857484,
+        "norm_link_mean": 1.8383054215401136,
+        "norm_sram_mean": 0.8604624893091707,
+        "latency_p95": 753.204987568325,
+        "traffic_mean": 58721357004.8,
+        "link_mean": 0.00340218451529248,
+        "sram_mean": 0.162725830078125,
+        "seeds": 5
+      },
+      {
+        "policy": "WaferAgent-full-adaptive",
+        "norm_latency_mean": 0.9952149480551487,
+        "norm_latency_std": 0.002259310866660611,
+        "norm_traffic_mean": 1.5870003673509756,
+        "norm_link_mean": 1.201483010605943,
+        "norm_sram_mean": 0.5563265503719602,
+        "latency_p95": 730.78406147427,
+        "traffic_mean": 47111733248.0,
+        "link_mean": 0.0022236059613238396,
+        "sram_mean": 0.1052093505859375,
+        "seeds": 5
+      }
+    ],
+    "limitations": "Natural sessions only; adaptive policies use balanced admission."
+  },
+  "Figure R3-3": {
+    "files": [
+      "/home/duzc/data/experiments/agent_trace_upload/experiments/round3_adaptive_prefix/figures_round3/fig_r3_3_adaptive_prefix_sensitivity.pdf",
+      "/home/duzc/data/experiments/agent_trace_upload/experiments/round3_adaptive_prefix/figures_round3/fig_r3_3_adaptive_prefix_sensitivity.svg",
+      "/home/duzc/data/experiments/agent_trace_upload/experiments/round3_adaptive_prefix/figures_round3/fig_r3_3_adaptive_prefix_sensitivity.png"
+    ],
+    "source_csv": "/home/duzc/data/experiments/agent_trace_upload/experiments/round3_adaptive_prefix/figures_round3/fig_r3_3_source.csv",
+    "core_values": [
+      {
+        "axis": "max_prefix_replicas",
+        "value": "0",
+        "norm_latency": 0.9952149480551487,
+        "norm_traffic": 1.5870003673509756,
+        "sram_pressure": 0.101361083984375,
+        "accepted_replicas": 0.0
+      },
+      {
+        "axis": "max_prefix_replicas",
+        "value": "1",
+        "norm_latency": 0.9952149480551487,
+        "norm_traffic": 1.5870003673509756,
+        "sram_pressure": 0.1052093505859375,
+        "accepted_replicas": 71.0
+      },
+      {
+        "axis": "max_prefix_replicas",
+        "value": "2",
+        "norm_latency": 1.024228831636724,
+        "norm_traffic": 1.9780808030857484,
+        "sram_pressure": 0.11368408203125,
+        "accepted_replicas": 142.0
+      },
+      {
+        "axis": "max_prefix_replicas",
+        "value": "4",
+        "norm_latency": 1.054569153438352,
+        "norm_traffic": 2.3852363762239146,
+        "sram_pressure": 0.127252197265625,
+        "accepted_replicas": 210.4
+      },
+      {
+        "axis": "sram_admission_threshold",
+        "value": "0.6",
+        "norm_latency": 0.9952149480551487,
+        "norm_traffic": 1.5870003673509756,
+        "sram_pressure": 0.1052093505859375,
+        "accepted_replicas": 71.0
+      },
+      {
+        "axis": "sram_admission_threshold",
+        "value": "0.8",
+        "norm_latency": 0.9952149480551487,
+        "norm_traffic": 1.5870003673509756,
+        "sram_pressure": 0.1052093505859375,
+        "accepted_replicas": 71.0
+      },
+      {
+        "axis": "sram_admission_threshold",
+        "value": "1.0",
+        "norm_latency": 0.9952149480551487,
+        "norm_traffic": 1.5870003673509756,
+        "sram_pressure": 0.1052093505859375,
+        "accepted_replicas": 71.0
+      },
+      {
+        "axis": "admission_mode",
+        "value": "aggressive",
+        "norm_latency": 1.024228831636724,
+        "norm_traffic": 1.9780808030857484,
+        "sram_pressure": 0.128875732421875,
+        "accepted_replicas": 205.2
+      },
+      {
+        "axis": "admission_mode",
+        "value": "balanced",
+        "norm_latency": 0.9952149480551487,
+        "norm_traffic": 1.5870003673509756,
+        "sram_pressure": 0.1052093505859375,
+        "accepted_replicas": 71.0
+      },
+      {
+        "axis": "admission_mode",
+        "value": "conservative",
+        "norm_latency": 0.9952149480551487,
+        "norm_traffic": 1.5870003673509756,
+        "sram_pressure": 0.101361083984375,
+        "accepted_replicas": 0.0
+      }
+    ],
+    "limitations": "Sensitivity uses natural-only traces and analytical replay parameters."
+  },
+  "Figure R3-4": {
+    "files": [
+      "/home/duzc/data/experiments/agent_trace_upload/experiments/round3_adaptive_prefix/figures_round3/fig_r3_4_incremental_ablation.pdf",
+      "/home/duzc/data/experiments/agent_trace_upload/experiments/round3_adaptive_prefix/figures_round3/fig_r3_4_incremental_ablation.svg",
+      "/home/duzc/data/experiments/agent_trace_upload/experiments/round3_adaptive_prefix/figures_round3/fig_r3_4_incremental_ablation.png"
+    ],
+    "source_csv": "/home/duzc/data/experiments/agent_trace_upload/experiments/round3_adaptive_prefix/figures_round3/fig_r3_4_source.csv",
+    "core_values": {
+      "adaptive": [
+        {
+          "step": "Baseline",
+          "ablation_path": "adaptive",
+          "norm_latency": 1.0,
+          "norm_traffic": 1.0,
+          "sram_pressure": 0.1891143798828125,
+          "max_link_utilization": 0.0018507177726986
+        },
+        {
+          "step": "+adaptive-prefix",
+          "ablation_path": "adaptive",
+          "norm_latency": 1.0,
+          "norm_traffic": 1.0,
+          "sram_pressure": 0.1891143798828125,
+          "max_link_utilization": 0.0018507177726986
+        },
+        {
+          "step": "+tool-gap",
+          "ablation_path": "adaptive",
+          "norm_latency": 0.9865316485057462,
+          "norm_traffic": 1.0,
+          "sram_pressure": 0.1891143798828125,
+          "max_link_utilization": 0.00187596434221926
+        },
+        {
+          "step": "+learned-role",
+          "ablation_path": "adaptive",
+          "norm_latency": 0.9952149480551487,
+          "norm_traffic": 1.5870003673509756,
+          "sram_pressure": 0.1052093505859375,
+          "max_link_utilization": 0.0022236059613238396
+        },
+        {
+          "step": "Full-adaptive",
+          "ablation_path": "adaptive",
+          "norm_latency": 0.9952149480551487,
+          "norm_traffic": 1.5870003673509756,
+          "sram_pressure": 0.1052093505859375,
+          "max_link_utilization": 0.0022236059613238396
+        }
+      ],
+      "old": [
+        {
+          "step": "Baseline",
+          "ablation_path": "old_prefix",
+          "norm_latency": 1.0,
+          "norm_traffic": 1.0,
+          "sram_pressure": 0.1891143798828125,
+          "max_link_utilization": 0.0018507177726986
+        },
+        {
+          "step": "+old-prefix",
+          "ablation_path": "old_prefix",
+          "norm_latency": 1.0013015115322736,
+          "norm_traffic": 1.0170058776156097,
+          "sram_pressure": 0.2870758056640625,
+          "max_link_utilization": 0.0021680587701912598
+        },
+        {
+          "step": "+tool-gap",
+          "ablation_path": "old_prefix",
+          "norm_latency": 0.9878331600380199,
+          "norm_traffic": 1.0170058776156097,
+          "sram_pressure": 0.2870758056640625,
+          "max_link_utilization": 0.00219762514914462
+        },
+        {
+          "step": "+learned-role",
+          "ablation_path": "old_prefix",
+          "norm_latency": 1.024228831636724,
+          "norm_traffic": 1.9780808030857484,
+          "sram_pressure": 0.162725830078125,
+          "max_link_utilization": 0.00340218451529248
+        },
+        {
+          "step": "Full-old",
+          "ablation_path": "old_prefix",
+          "norm_latency": 1.024228831636724,
+          "norm_traffic": 1.9780808030857484,
+          "sram_pressure": 0.162725830078125,
+          "max_link_utilization": 0.00340218451529248
+        }
+      ]
+    },
+    "limitations": "Full-adaptive currently equals +learned-role because no phase-isolation mechanism is implemented."
+  },
+  "Figure R3-5": {
+    "files": [
+      "/home/duzc/data/experiments/agent_trace_upload/experiments/round3_adaptive_prefix/figures_round3/fig_r3_5_natural_vs_controlled_sanity.pdf",
+      "/home/duzc/data/experiments/agent_trace_upload/experiments/round3_adaptive_prefix/figures_round3/fig_r3_5_natural_vs_controlled_sanity.svg",
+      "/home/duzc/data/experiments/agent_trace_upload/experiments/round3_adaptive_prefix/figures_round3/fig_r3_5_natural_vs_controlled_sanity.png"
+    ],
+    "source_csv": "/home/duzc/data/experiments/agent_trace_upload/experiments/round3_adaptive_prefix/figures_round3/fig_r3_5_source.csv",
+    "core_values": {
+      "natural_fanout_events": 86,
+      "controlled_fanout_events": 12
+    },
+    "limitations": "Controlled sweep is a sanity/stress proxy only and is not used for main claims."
+  }
+}

@@ -1,0 +1,73 @@
+model:
+  name: qwen3.6-27b-sglang-gpu1
+  endpoints:
+    - http://127.0.0.1:30004/v1
+  model_path: /data2/model_zoo/Qwen/Qwen3.6-27B
+  replay_only: true
+  model_calls_in_round3: 0
+
+input:
+  inherited_round2_dir: ../round2_natural_agent_traces
+  main_scope: natural
+  controlled_scope: sensitivity_only
+
+wafer:
+  main_grid_size: 16
+  main_region_sram_gb: 16
+  main_link_bandwidth_GBps: 512
+  main_role_prediction_accuracy: 0.75
+  grid_size: [8, 16, 32]
+  region_sram_gb: [4, 8, 16]
+  link_bandwidth_GBps: [64, 128, 256, 512]
+  prefill_tokens_per_ms: 900
+  decode_tokens_per_ms: 25
+  remote_stall_factor: 1.0
+  replication_cost_factor: 1.0
+  migration_cost_factor: 1.0
+  role_prediction_accuracy: [0.25, 0.5, 0.75, 0.9, 1.0]
+  sram_pressure_penalty: 0.15
+  hotspot_penalty: 0.15
+  seeds: [0, 1, 2, 3, 4]
+
+prefix_admission:
+  prefix_admission_mode: balanced
+  modes:
+    conservative:
+      benefit_multiplier: 20.0
+      copy_cost_multiplier: 2.0
+      hotspot_multiplier: 2.0
+      max_prefix_replicas: 1
+      min_fanout_for_replication: 4
+      sram_admission_threshold: 0.6
+      hotspot_admission_threshold: 0.5
+    balanced:
+      benefit_multiplier: 1.05
+      copy_cost_multiplier: 1.00
+      hotspot_multiplier: 1.00
+      max_prefix_replicas: 1
+      min_fanout_for_replication: 3
+      sram_admission_threshold: 0.8
+      hotspot_admission_threshold: 0.75
+    aggressive:
+      benefit_multiplier: 0.45
+      copy_cost_multiplier: 0.65
+      hotspot_multiplier: 0.50
+      max_prefix_replicas: 2
+      min_fanout_for_replication: 2
+      sram_admission_threshold: 1.0
+      hotspot_admission_threshold: 1.0
+  max_prefix_replicas: [0, 1, 2, 4]
+  default_max_prefix_replicas: 1
+  min_fanout_for_replication: [2, 3, 4]
+  default_min_fanout_for_replication: 3
+  sram_admission_threshold: [0.6, 0.8, 1.0]
+  default_sram_admission_threshold: 0.8
+  hotspot_admission_threshold: [0.5, 0.75, 1.0]
+  default_hotspot_admission_threshold: 0.75
+  expected_reuse_mode: [fanout, critical_path_weighted, oracle]
+  default_expected_reuse_mode: critical_path_weighted
+
+figures:
+  dpi: 300
+  single_col_width: 3.45
+  double_col_width: 7.1
