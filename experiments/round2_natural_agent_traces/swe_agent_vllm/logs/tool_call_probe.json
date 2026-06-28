@@ -1,0 +1,42 @@
+{
+  "id": "chatcmpl-645042bb2cc6438f95efd832cefd7c3e",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": null,
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-a83281979a2d4b7bb9ef11a30170e6a3",
+            "function": {
+              "arguments": "{\"command\": \"echo hello\"}",
+              "name": "bash"
+            },
+            "type": "function"
+          }
+        ]
+      },
+      "stop_reason": null
+    }
+  ],
+  "created": 1782636424,
+  "model": "qwen-vllm-gpu1",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 20,
+    "prompt_tokens": 167,
+    "total_tokens": 187,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null
+}

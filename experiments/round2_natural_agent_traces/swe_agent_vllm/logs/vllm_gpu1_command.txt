@@ -1,0 +1,1 @@
+CUDA_VISIBLE_DEVICES=1 /home/duzc/data/agent_wafer/.venv/bin/vllm serve /data2/hyb_data/models/Qwen2.5-7B-Instruct --served-model-name qwen-vllm-gpu1 --host 127.0.0.1 --port 30003 --enable-prefix-caching --enable-auto-tool-choice --tool-call-parser hermes --gpu-memory-utilization 0.72 --max-model-len 32768 --disable-log-requests

@@ -1,0 +1,17 @@
+{
+  "timestamp_local": "2026-06-28T16:44:00+08:00",
+  "gpu_query": "0, NVIDIA H100 PCIe, 71569, 81559, 98\n1, NVIDIA H100 PCIe, 54463, 81559, 0\n",
+  "vllm_models_endpoint": "{\"object\":\"list\",\"data\":[{\"id\":\"qwen-vllm-gpu1\",\"object\":\"model\",\"created\":1782636406,\"owned_by\":\"vllm\",\"root\":\"/data2/hyb_data/models/Qwen2.5-7B-Instruct\",\"parent\":null,\"max_model_len\":32768,\"permission\":[{\"id\":\"modelperm-89e65dcfee5a456bb60281844e0af683\",\"object\":\"model_permission\",\"created\":1782636406,\"allow_create_engine\":false,\"allow_sampling\":true,\"allow_logprobs\":true,\"allow_search_indices\":false,\"allow_view\":true,\"allow_fine_tuning\":false,\"organization\":\"*\",\"group\":null,\"is_blocking\":false}]}]}",
+  "python_and_package_versions": "3.11.14 (main, Oct 28 2025, 12:11:26) [Clang 20.1.4 ]\ntorch==2.5.1\nvllm==0.6.4.post1\ntransformers==4.46.3\ndatasets==4.0.0\nopenai==2.37.0\npandas==3.0.3\nmatplotlib==3.10.9\n",
+  "served_model": "qwen-vllm-gpu1",
+  "served_model_path": "/data2/hyb_data/models/Qwen2.5-7B-Instruct",
+  "endpoint": "http://127.0.0.1:30003/v1",
+  "gpu": "CUDA_VISIBLE_DEVICES=1",
+  "prefix_caching": true,
+  "tool_call_mode": {
+    "enable_auto_tool_choice": true,
+    "tool_call_parser": "hermes"
+  },
+  "qwen36_27b_status": "Not used: local config has model_type qwen3_5 / architecture Qwen3_5ForConditionalGeneration, unsupported by vLLM 0.6.4.post1 and transformers 4.46.3 in this environment.",
+  "docker_note": "SWE-bench Lite instance django__django-13933 selected because its evaluation image was already present locally; docker pull for marshmallow-code__marshmallow-1343 failed due bad registry mirror DNS docker.mirrors.ustc.edu.cn."
+}
