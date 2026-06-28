@@ -11,6 +11,16 @@ OUTPUT="${OUTPUT:-${ROOT_DIR}/trajectories/swebench_lite_test_django_13933_qwen_
 
 mkdir -p "${ROOT_DIR}/logs" "${ROOT_DIR}/trajectories"
 
+if [[ "${SERVED_MODEL}" == *sglang* ]]; then
+cat > "${ROOT_DIR}/logs/sglang_27b_gpu1_endpoint.txt" <<EOF
+endpoint: http://127.0.0.1:${PORT}/v1
+model: ${SERVED_MODEL}
+checkpoint: ${MODEL_PATH}
+
+The SGLang server must already be running. This mini-SWE-agent wrapper only
+checks the OpenAI-compatible endpoint and then runs SWE-bench against it.
+EOF
+else
 cat > "${ROOT_DIR}/logs/vllm_gpu1_command.txt" <<EOF
 CUDA_VISIBLE_DEVICES=1 vllm serve ${MODEL_PATH} \\
   --served-model-name ${SERVED_MODEL} \\
@@ -20,9 +30,10 @@ CUDA_VISIBLE_DEVICES=1 vllm serve ${MODEL_PATH} \\
   --gpu-memory-utilization 0.72 --max-model-len 32768 \\
   --disable-log-requests
 EOF
+fi
 
 if ! curl --noproxy '*' -fsS "http://127.0.0.1:${PORT}/v1/models" >/dev/null; then
-  echo "Start vLLM first with the command recorded in ${ROOT_DIR}/logs/vllm_gpu1_command.txt" >&2
+  echo "Start an OpenAI-compatible server first; see ${ROOT_DIR}/logs/ for the recorded vLLM/SGLang notes." >&2
   exit 2
 fi
 

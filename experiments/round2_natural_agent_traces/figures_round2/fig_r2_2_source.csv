@@ -1,0 +1,4 @@
+fanout_degree,replication_waste_bytes,shared_kv_bytes
+2,110690304.0,110690304.0
+4,332070912.0,110690304.0
+8,774832128.0,110690304.0

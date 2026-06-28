@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -20,7 +21,8 @@ def main() -> int:
     traj = Path(sys.argv[1])
     out = Path(sys.argv[2])
     data = json.loads(traj.read_text())
-    session_id = "swebench_lite_test_django_13933"
+    session_id = os.environ.get("MINI_SWE_SESSION_ID") or traj.stem
+    model_name = os.environ.get("MINI_SWE_MODEL") or "unknown"
     records = []
     last_llm_node = None
     llm_idx = 0
@@ -39,7 +41,7 @@ def main() -> int:
                 "node_id": node_id,
                 "parent_node_ids": [last_llm_node] if last_llm_node else [],
                 "role": "coder",
-                "model": "qwen-vllm-gpu1",
+                "model": model_name,
                 "phase": "unknown",
                 "prompt_text_hash": h(json.dumps(msg.get("extra", {}).get("response", {}), sort_keys=True)),
                 "prompt_blocks": [

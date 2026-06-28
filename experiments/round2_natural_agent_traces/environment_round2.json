@@ -1,0 +1,98 @@
+{
+  "timestamp": "2026-06-28T17:06:18+0800",
+  "hostname": "DG123",
+  "python": "3.11.14 (main, Oct 28 2025, 12:11:26) [Clang 20.1.4 ]",
+  "executable": "/home/duzc/data/agent_wafer/.venv/bin/python",
+  "model_path": "/data2/model_zoo/Qwen/Qwen3.6-27B",
+  "endpoints": [
+    "http://127.0.0.1:30004/v1"
+  ],
+  "gpu_occupancy": {
+    "cmd": "nvidia-smi",
+    "start_time": 1782637578.1868854,
+    "end_time": 1782637578.3975616,
+    "stdout": "Sun Jun 28 17:06:18 2026       \n+-----------------------------------------------------------------------------------------+\n| NVIDIA-SMI 570.211.01             Driver Version: 570.211.01     CUDA Version: 12.8     |\n|-----------------------------------------+------------------------+----------------------+\n| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n|                                         |                        |               MIG M. |\n|=========================================+========================+======================|\n|   0  NVIDIA H100 PCIe               Off |   00000000:16:00.0 Off |                    0 |\n| N/A   60C    P0            304W /  350W |   71569MiB /  81559MiB |     98%      Default |\n|                                         |                        |             Disabled |\n+-----------------------------------------+------------------------+----------------------+\n|   1  NVIDIA H100 PCIe               Off |   00000000:46:00.0 Off |                    0 |\n| N/A   40C    P0             77W /  350W |   71057MiB /  81559MiB |      0%      Default |\n|                                         |                        |             Disabled |\n+-----------------------------------------+------------------------+----------------------+\n                                                                                         \n+-----------------------------------------------------------------------------------------+\n| Processes:                                                                              |\n|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n|        ID   ID                                                               Usage      |\n|=========================================================================================|\n|    0   N/A  N/A            3568      G   /usr/lib/xorg/Xorg                        4MiB |\n|    0   N/A  N/A         2554877      C   ...ject/sglang/.venv/bin/python3        552MiB |\n|    0   N/A  N/A         2555199      C   sglang::scheduler                     70988MiB |\n|    1   N/A  N/A            3568      G   /usr/lib/xorg/Xorg                        4MiB |\n|    1   N/A  N/A         4160076      C   .../envs/sglang-v0510/bin/python        552MiB |\n|    1   N/A  N/A         4160327      C   sglang::scheduler                     70476MiB |\n+-----------------------------------------------------------------------------------------+\n",
+    "returncode": 0,
+    "success": true,
+    "timeout": false
+  },
+  "sglang_cli_version": {
+    "cmd": "/data2/hyb_data/envs/sglang-v0510/bin/sglang version",
+    "start_time": 1782637578.3975668,
+    "end_time": 1782637579.2132704,
+    "stdout": "sglang version: 0.0.0.dev0\ngit revision: a2ef57c\n",
+    "returncode": 0,
+    "success": true,
+    "timeout": false
+  },
+  "sglang_gpu1_process": {
+    "cmd": "ps -eo pid,ppid,stat,pcpu,pmem,etime,cmd | rg '30004|qwen3.6-27b-sglang-gpu1' || true",
+    "start_time": 1782637579.2132764,
+    "end_time": 1782637579.2822378,
+    "stdout": "4160076       1 Ssl   5.1  0.1       09:11 /data2/hyb_data/envs/sglang-v0510/bin/python /data2/hyb_data/envs/sglang-v0510/bin/sglang serve --model-path /data2/model_zoo/Qwen/Qwen3.6-27B --served-model-name qwen3.6-27b-sglang-gpu1 --host 127.0.0.1 --port 30004 --data-parallel-size 1 --mem-fraction-static 0.85 --reasoning-parser qwen3 --tool-call-parser qwen3_coder\n4189566 4189345 S+    0.0  0.0       00:00 /bin/bash -c ps -eo pid,ppid,stat,pcpu,pmem,etime,cmd | rg '30004|qwen3.6-27b-sglang-gpu1' || true\n4189568 4189566 S+    0.0  0.0       00:00 rg 30004|qwen3.6-27b-sglang-gpu1\n",
+    "returncode": 0,
+    "success": true,
+    "timeout": false
+  },
+  "modules": {
+    "torch": {
+      "available": true,
+      "version": "2.5.1+cu124"
+    },
+    "transformers": {
+      "available": true,
+      "version": "4.46.3"
+    },
+    "vllm": {
+      "available": true,
+      "version": "0.6.4.post1"
+    },
+    "sglang": {
+      "available": false,
+      "error": "ModuleNotFoundError: No module named 'sglang'"
+    },
+    "openai": {
+      "available": true,
+      "version": "2.37.0"
+    },
+    "pandas": {
+      "available": true,
+      "version": "3.0.3"
+    },
+    "matplotlib": {
+      "available": true,
+      "version": "3.10.9"
+    }
+  },
+  "serving_probe": [
+    {
+      "endpoint": "http://127.0.0.1:30004/v1",
+      "success": true,
+      "output": "{\"object\":\"list\",\"data\":[{\"id\":\"qwen3.6-27b-sglang-gpu1\",\"object\":\"model\",\"created\":1782637582,\"owned_by\":\"sglang\",\"root\":\"qwen3.6-27b-sglang-gpu1\",\"parent\":null,\"max_model_len\":262144}]}"
+    }
+  ],
+  "agent_framework_probe": {
+    "mini_swe_agent": false,
+    "sweagent": false,
+    "aider": false,
+    "openhands": false,
+    "langgraph": false,
+    "autogen": false
+  },
+  "cuda": {
+    "available": true,
+    "torch_cuda": "12.4",
+    "gpu_count": 2
+  },
+  "kv_config": {
+    "model_path": "/data2/model_zoo/Qwen/Qwen3.6-27B",
+    "source": "config_json_text_config",
+    "layers": 64,
+    "num_key_value_heads": 4,
+    "head_dim": 256,
+    "dtype": "bfloat16",
+    "bytes_per_elem": 2,
+    "notes": [],
+    "bytes_per_token": 262144
+  }
+}

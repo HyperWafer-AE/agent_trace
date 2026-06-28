@@ -1,0 +1,115 @@
+{
+  "Figure R2-1": {
+    "files": [
+      "/home/duzc/data/experiments/agent_trace_upload/experiments/round2_natural_agent_traces/figures_round2/fig_r2_1_natural_workload.pdf",
+      "/home/duzc/data/experiments/agent_trace_upload/experiments/round2_natural_agent_traces/figures_round2/fig_r2_1_natural_workload.svg",
+      "/home/duzc/data/experiments/agent_trace_upload/experiments/round2_natural_agent_traces/figures_round2/fig_r2_1_natural_workload.png"
+    ],
+    "source_csv": "/home/duzc/data/experiments/agent_trace_upload/experiments/round2_natural_agent_traces/figures_round2/fig_r2_1_source.csv",
+    "core_values": {
+      "natural_fanout_events": 86,
+      "hot_tool_types": [
+        "build",
+        "docker",
+        "file_read",
+        "patch",
+        "search",
+        "shell",
+        "test"
+      ]
+    },
+    "limitations": "Natural role branching comes from the dynamic runtime; controlled sweep is labeled separately."
+  },
+  "Figure R2-2": {
+    "files": [
+      "/home/duzc/data/experiments/agent_trace_upload/experiments/round2_natural_agent_traces/figures_round2/fig_r2_2_shared_prefix_sweep.pdf",
+      "/home/duzc/data/experiments/agent_trace_upload/experiments/round2_natural_agent_traces/figures_round2/fig_r2_2_shared_prefix_sweep.svg",
+      "/home/duzc/data/experiments/agent_trace_upload/experiments/round2_natural_agent_traces/figures_round2/fig_r2_2_shared_prefix_sweep.png"
+    ],
+    "source_csv": "/home/duzc/data/experiments/agent_trace_upload/experiments/round2_natural_agent_traces/figures_round2/fig_r2_2_source.csv",
+    "core_values": {
+      "degrees": [
+        2,
+        4,
+        8
+      ]
+    },
+    "limitations": "Panel b-d use trace-derived controlled fan-out proxies plus replay source data."
+  },
+  "Figure R2-3": {
+    "files": [
+      "/home/duzc/data/experiments/agent_trace_upload/experiments/round2_natural_agent_traces/figures_round2/fig_r2_3_tool_gap_migration.pdf",
+      "/home/duzc/data/experiments/agent_trace_upload/experiments/round2_natural_agent_traces/figures_round2/fig_r2_3_tool_gap_migration.svg",
+      "/home/duzc/data/experiments/agent_trace_upload/experiments/round2_natural_agent_traces/figures_round2/fig_r2_3_tool_gap_migration.png"
+    ],
+    "source_csv": "/home/duzc/data/experiments/agent_trace_upload/experiments/round2_natural_agent_traces/figures_round2/fig_r2_3_source.csv",
+    "core_values": {
+      "tool_types": [
+        "build",
+        "docker",
+        "file_read",
+        "patch",
+        "search",
+        "shell",
+        "test"
+      ]
+    },
+    "limitations": "Migration only moves pre-existing hot state, not tool output."
+  },
+  "Figure R2-4": {
+    "files": [
+      "/home/duzc/data/experiments/agent_trace_upload/experiments/round2_natural_agent_traces/figures_round2/fig_r2_4_role_controls.pdf",
+      "/home/duzc/data/experiments/agent_trace_upload/experiments/round2_natural_agent_traces/figures_round2/fig_r2_4_role_controls.svg",
+      "/home/duzc/data/experiments/agent_trace_upload/experiments/round2_natural_agent_traces/figures_round2/fig_r2_4_role_controls.png"
+    ],
+    "source_csv": "/home/duzc/data/experiments/agent_trace_upload/experiments/round2_natural_agent_traces/figures_round2/fig_r2_4_source.csv",
+    "core_values": {},
+    "limitations": "Learned/fixed/shuffled controls use the same session graph and differ only in role labels/layout."
+  },
+  "Figure R2-5": {
+    "files": [
+      "/home/duzc/data/experiments/agent_trace_upload/experiments/round2_natural_agent_traces/figures_round2/fig_r2_5_end_to_end.pdf",
+      "/home/duzc/data/experiments/agent_trace_upload/experiments/round2_natural_agent_traces/figures_round2/fig_r2_5_end_to_end.svg",
+      "/home/duzc/data/experiments/agent_trace_upload/experiments/round2_natural_agent_traces/figures_round2/fig_r2_5_end_to_end.png"
+    ],
+    "source_csv": "/home/duzc/data/experiments/agent_trace_upload/experiments/round2_natural_agent_traces/figures_round2/fig_r2_5_source.csv",
+    "core_values": {},
+    "limitations": "Oracle excluded from deployable policy comparison. In the default replay, WaferAgent-full is worse than Session-local because aggressive prefix replication dominates the tool-gap and learned-role gains."
+  },
+  "Figure R2-6": {
+    "files": [
+      "/home/duzc/data/experiments/agent_trace_upload/experiments/round2_natural_agent_traces/figures_round2/fig_r2_6_incremental_ablation.pdf",
+      "/home/duzc/data/experiments/agent_trace_upload/experiments/round2_natural_agent_traces/figures_round2/fig_r2_6_incremental_ablation.svg",
+      "/home/duzc/data/experiments/agent_trace_upload/experiments/round2_natural_agent_traces/figures_round2/fig_r2_6_incremental_ablation.png"
+    ],
+    "source_csv": "/home/duzc/data/experiments/agent_trace_upload/experiments/round2_natural_agent_traces/figures_round2/fig_r2_6_source.csv",
+    "core_values": [
+      {
+        "step": "Baseline",
+        "norm_latency": 1.0,
+        "norm_traffic": 1.0
+      },
+      {
+        "step": "+prefix",
+        "norm_latency": 1.4368540530190237,
+        "norm_traffic": 1.6351369356845957
+      },
+      {
+        "step": "+tool-gap",
+        "norm_latency": 1.1760003572766076,
+        "norm_traffic": 1.6351369356845957
+      },
+      {
+        "step": "+role",
+        "norm_latency": 1.211975670310381,
+        "norm_traffic": 1.6940306810658152
+      },
+      {
+        "step": "Full",
+        "norm_latency": 1.211975670310381,
+        "norm_traffic": 1.6940306810658152
+      }
+    ],
+    "limitations": "Ablation is cumulative over the same replay input. The default prefix step increases traffic/latency, so this figure should be read as a control exposing an untuned policy component."
+  }
+}
